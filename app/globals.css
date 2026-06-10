@@ -1,0 +1,385 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: IRANYekanX-Regular;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  /*  
+  "& .muirtl-ahj2mt-MuiTypography-root" 
+    -moz-font-feature-settings: "ss03";
+    -webkit-font-feature-settings: "ss03";
+    font-feature-settings: "ss03"; */
+}
+
+body {
+  font-family: IRANYekanX-Regular;
+  orientation: landscape;
+  padding: 0 !important;
+}
+
+span {
+  font-family: IRANYekanX-Regular;
+}
+
+
+/* body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+    direction: rtl;
+}
+span
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+} */
+
+@layer utilities {
+
+  /* Display Typography */
+  .DisplayXLarge {
+    font-size: 4.5rem;
+    line-height: 5rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+
+  .DisplayLarge {
+    font-size: 3rem;
+    line-height: 4rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+
+  .DisplayStandard {
+    font-size: 2.5rem;
+    line-height: 3rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+
+  .DisplaySmall {
+    font-size: 2rem;
+    line-height: 2.5rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+
+  .DisplayXSmall {
+    font-size: 1.5rem;
+    line-height: 1.75rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+
+  /* Title Typography */
+  .TitleLarge {
+    font-size: 1.75rem;
+    line-height: 2.25rem;
+    font-family: Dana_SemiBold;
+    font-weight: 700;
+  }
+
+  .TitleStandard {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+    font-family: Dana_Bold;
+    font-weight: 700;
+  }
+  .TitleStandard-2 {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+    font-family: Dana_Bold;
+    font-weight: 600;
+  }
+
+  .TitleSmall {
+    font-size: 1rem;
+    line-height: 1.625rem;
+    font-family: Dana_Bold;
+    font-weight: 600;
+  }
+
+  /* Label Typography */
+  .LabelXLarge-T {
+    font-size: 4.5rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+  .LabelXLarge-Tb {
+    font-size: 4.5rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 600;
+  }
+  .LabelXLarge-T2 {
+    font-size: 3.5rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 550;
+  }
+    .LabelXLarge-T3 {
+    font-size: 1.8rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 600;
+  }
+     .LabelXLarge-S {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 550;
+  }
+
+  .LabelXLarge-R {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 550;
+  }
+
+  .LabelLarge-S {
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 500;
+  }
+
+  .LabelLarge-R {
+    font-size: 1rem;
+    line-height: 1.7rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 500;
+  }
+
+  .LabelStandard-S {
+    font-size: 2.875rem;
+    line-height: 4rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+    .LabelStandard-S2 {
+    font-size: 2.2rem;
+    line-height: 3rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+  
+
+  .LabelStandard-R {
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 600;
+  }
+  .LabelStandard-R2 {
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .LabelSmall-S {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+
+  .LabelSmall-R {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .LabelXSmall-S {
+    font-size: 0.625rem;
+    line-height: 0.875rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+
+  .LabelXSmall-R {
+    font-size: 0.625rem;
+    line-height: 0.875rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .Label2XSmall-S {
+    font-size: 0.5rem;
+    line-height: 0.875rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 600;
+  }
+
+  /* Paragraph Typography */
+  .ParagraphXLarge-S {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+
+  .ParagraphXLarge-R {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 600;
+  }
+
+  .ParagraphLarge-S2 {
+    font-size: 2rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 500;
+  }
+  .ParagraphLarge-S {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 500;
+  }
+
+  .ParagraphLarge-R {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .ParagraphStandard-S {
+    font-size: 0.875rem;
+    line-height: 1.375rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 400;
+  }
+
+  .ParagraphStandard-R {
+    font-size: 0.875rem;
+    line-height: 1.375rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .ParagraphSmall-S {
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+
+  .ParagraphSmall-R {
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+
+  .ParagraphXSmall-S {
+    font-size: 0.625rem;
+    line-height: 1.125rem;
+    font-family: IRANYekanX-SemiBold;
+    font-weight: 600;
+  }
+
+  .ParagraphXSmall-R {
+    font-size: 0.625rem;
+    line-height: 1.125rem;
+    font-family: IRANYekanX-Regular;
+    font-weight: 400;
+  }
+}
+
+/* .MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.mui-style-rtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root {
+  border-radius: 2rem !important;
+}
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-multiline.mui-style-rtl-byekmu-MuiInputBase-root-MuiOutlinedInput-root{
+  border-radius: 2rem !important;
+
+}
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-formControl.\!LabelSmall-R.\!text-\[\#7e8287\].mui-style-rtl-1cp8fbp-MuiInputBase-root-MuiOutlinedInput-root{
+  border-radius: 2rem !important;
+
+}
+
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.mui-style-rtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root Mui-focused {
+    border-color: 'green' !important;
+}
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.muirtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root{
+  border-radius: 2rem !important;
+
+}
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-multiline.muirtl-byekmu-MuiInputBase-root-MuiOutlinedInput-root{
+  border-radius: 2rem !important;
+  
+} */
+
+.map {
+  height: 300px;
+  padding: 20px;
+  border-radius: 10px;
+}
+/* .leaflet-control-zoom.leaflet-bar.leaflet-control{
+  position: relative !important;
+    left: 32rem !important;
+} */
+ /* fieldset.MuiOutlinedInput-notchedOutline.muirtl-1ll44ll-MuiOutlinedInput-notchedOutline{
+  background-color: white;
+ } */
+
+ .MuiFormControl-root.MuiFormControl-marginNormal.MuiFormControl-fullWidth.\!LabelStandard-R.text-white.muirtl-kett7e-MuiFormControl-root {
+    width: 100%;
+    background-color: white;
+    border-radius: 2rem;
+}
+
+.sc-cHqXqK.icKIcv {
+    background-color: aquamarine;
+}
+input{
+    font-size: 0.9rem !important;
+    line-height: 1rem !important;
+    font-family: IRANYekanX-SemiBold !important ;
+    font-weight: 600 !important;
+    margin-top: 0.5rem !important;
+    margin-right: 0.5rem !important;
+  }
+
+
+span.MuiTabs-indicator.muirtl-1ppfi9s-MuiTabs-indicator {
+    display: none;
+}
+
+.leaflet-top.leaflet-left {
+    right: 1rem !important;
+    left: auto;
+}
+.leaflet-container.leaflet-touch.leaflet-retina.leaflet-fade-anim.leaflet-grab.leaflet-touch-drag.leaflet-touch-zoom {
+    z-index: 0 !important;
+}
+
+.mui{
+  color: black !important;
+  fill: black !important;
+  border-color: black !important;
+}
+
+hr{
+  border-color: #55A630 !important;
+}
+hr.w-full.block.bg-\[\#7e8287\].my-4 {
+    border-color: rgb(235 238 241) !important;
+}
+
+span.MuiTabs-indicator.mui-style-rtl-1ppfi9s-MuiTabs-indicator {
+    display: none;
+}

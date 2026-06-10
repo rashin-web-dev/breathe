@@ -1,0 +1,161 @@
+/* @font-face {
+  font-family: Dana_Light;
+  font-style: normal;
+  font-weight: 300;
+  src: url("../app/fonts/WOFF/PelakFA-light.woff") format("woff"),
+    url("../app/fonts/WOFF2/PelakFA-light.woff2") format("woff2");
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+@font-face {
+  font-family: Dana_Medium;
+  font-style: normal;
+  font-weight: 500;
+  src: url("../app/fonts/WOFF/PelakFA-Medium.woff") format("woff"),
+    url("../app/fonts/WOFF2/PelakFA-Medium.woff2") format("woff2");
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+@font-face {
+  font-family: pelak_bold;
+  font-style: normal;
+  font-weight: bold;
+  src: url("../app/fonts/WOFF/PelakFA-Bold.woff") format("woff"),
+    url("../app/fonts/WOFF2/PelakFA-Bold.woff2") format("woff2");
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+/* @font-face {
+  font-family: pelak_regular;
+  font-style: normal;
+  font-weight: normal;
+  src: url("../app/fonts/WOFF/PelakFA-Regular.woff") format("woff"),
+    url("../app/fonts/WOFF2/PelakFA-Regular.woff2") format("woff2");
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+} */
+
+/* @font-face {
+  font-family: pelak_extra_bold;
+  font-style: normal;
+  font-weight: 900;
+  src: url("../app/fonts/WOFF/PelakFA-ExtraBold.woff") format("woff"),
+    url("../app/fonts/WOFF2/PelakFA-ExtraBold.woff2") format("woff2");
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+} */
+
+/* Dana Font */
+@font-face { 
+  font-family: Dana_Light;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/DanaVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/DanaVF.woff2") format("woff2");
+}
+
+.ss02 {
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+@font-face {
+  font-family: Dana_Regular;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/DanaVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/DanaVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Dana_Medium;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/DanaVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/DanaVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Dana_SemiBold;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/DanaVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/DanaVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Dana_Bold;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/DanaVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/DanaVF.woff2") format("woff2");
+}
+/* IRANYekanX Font */
+@font-face {
+  font-family: IRANYekanX-Light;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/IRANYekanXVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/IRANYekanXVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX-Regular;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/IRANYekanXVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/IRANYekanXVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX-Medium;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/IRANYekanXVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/IRANYekanXVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX-SemiBold;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/IRANYekanXVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/IRANYekanXVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX-Bold;
+  font-style: normal;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+  src: url("../app/fonts/WOFF/IRANYekanXVF.woff") format("woff"),
+    url("../app/fonts/WOFF2/IRANYekanXVF.woff2") format("woff2");
+}

@@ -1,0 +1,58 @@
+import React from "react";
+import PropTypes from "prop-types";
+import { useFormContext, Controller } from "react-hook-form";
+import {
+  Radio,
+  RadioGroup,
+  FormHelperText,
+  FormControlLabel,
+} from "@mui/material";
+RHFRadioGroup.propTypes = {
+  name: PropTypes.string,
+  options: PropTypes.arrayOf(PropTypes.string),
+  getOptionLabel: PropTypes.arrayOf(PropTypes.string),
+};
+export default function RHFRadioGroup({
+  name,
+  options,
+  getOptionLabel,
+  ...other
+}) {
+  const { control } = useFormContext();
+  const { labeltext } = other;
+  return (
+    <Controller
+      name={name}
+      control={control}
+      render={({ field, fieldState: { error } }) => {
+        return (
+          <>
+            {labeltext && (
+              <label className="text-auth-label-text LabelSmall-S">
+                {labeltext}
+              </label>
+            )}
+            <RadioGroup {...field} row {...other}>
+              {options?.map((option, index) => (
+                <FormControlLabel
+                  className="mr-0 ml-3"
+                  key={option}
+                  value={option}
+                  control={<Radio />}
+                  label={
+                    getOptionLabel?.length ? getOptionLabel[index] : option
+                  }
+                />
+              ))}
+            </RadioGroup>
+            {!!error && (
+              <FormHelperText error sx={{ px: 2 }}>
+                {error.message}
+              </FormHelperText>
+            )}
+          </>
+        );
+      }}
+    />
+  );
+}
