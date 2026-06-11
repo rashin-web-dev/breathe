@@ -1,19 +1,10 @@
 
 "use client";
 import React, { useContext } from "react";
-// import { TEInput, TERipple } from "tw-elements-react";
-// import { useUpdateUserMutation, } from '../../redux/services/auth/registerAPI';
-// import { useNavigate } from "react-router-dom";
+
 import { useRouter } from "next/navigation";
 import Swal from 'sweetalert2';
-import Header from "../../components/header/header";
-import * as yup from "yup";
-// import { useLocation } from 'react-router-dom';
 
-// import { UserContext } from "../../UserContext";
-// import { useGetCartQuery } from "../../redux/services/userPnael/userPnaelAPI";
-import Image from "next/image";
-import Link from "next/link";
 import { TextField, Button, Typography, Box } from "@mui/material";
 import { useFormik } from "formik";
 
