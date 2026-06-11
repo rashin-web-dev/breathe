@@ -28,8 +28,8 @@ import theme from "@/ui/Theme/theme";
 export default function UpdateUser() {
     const router = useRouter();
     const form = useFormik({
-      initialValues: {
-        firstName: "راشین",
+        initialValues: {
+        firstName: "Rashin",
         lastName: "",
         address: "",
         email: "",
@@ -96,12 +96,12 @@ export default function UpdateUser() {
                 onSubmit={form.handleSubmit}
                 className=" child:min-w-full md:child:min-w-[20rem] flex flex-wrap justify-between"
               >
-                <div dir="rtl" className=" flex flex-col">
+                <div dir="ltr" className=" flex flex-col">
                   <TextField
                     InputProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
                     label={
-                      <a className={`LabelSmall-S mr-2 my-auto   `}>نام</a>
+                      <a className={`LabelSmall-S mr-2 my-auto   `}>First Name</a>
                     }
                     variant="outlined"
                     fullWidth
@@ -117,13 +117,13 @@ export default function UpdateUser() {
                     </span>
                   )}
                 </div>
-                <div dir="rtl" className=" flex flex-col">
+                <div dir="ltr" className=" flex flex-col">
                   <TextField
                     InputProps={{ sx: { borderRadius: "2rem" } }}
                     className="!LabelSmall-S"
                     autoComplete="new-password"
                     label={
-                      <a className={`LabelSmall-S mr-2   `}>نام خانوادگی</a>
+                      <a className={`LabelSmall-S mr-2   `}>Last Name</a>
                     }
                     variant="outlined"
                     fullWidth
@@ -140,11 +140,11 @@ export default function UpdateUser() {
                   )}
                 </div>
 
-                <div dir="rtl" className=" flex flex-col">
+                <div dir="ltr" className=" flex flex-col">
                   <TextField
                     InputProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
-                    label={<a className={`LabelSmall-S mr-2   `}>موبایل</a>}
+                    label={<a className={`LabelSmall-S mr-2   `}>Mobile</a>}
                     variant="outlined"
                     fullWidth
                     name="mobile"
@@ -159,11 +159,11 @@ export default function UpdateUser() {
                     </span>
                   )}
                 </div>
-                <div dir="rtl" className=" flex flex-col">
+                <div dir="ltr" className=" flex flex-col">
                   <TextField
                     InputProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
-                    label={<a className={`LabelSmall-S mr-2   `}>ایمیل</a>}
+                    label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
                     variant="outlined"
                     fullWidth
                     name="email"
@@ -178,11 +178,11 @@ export default function UpdateUser() {
                     </span>
                   )}
                 </div>
-                <div dir="rtl" className=" flex flex-col min-w-[22rem]">
+                <div dir="ltr" className=" flex flex-col min-w-[22rem]">
                   <TextField
                     InputProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
-                    label={<a className={`LabelSmall-S mr-2   `}>آدرس</a>}
+                    label={<a className={`LabelSmall-S mr-2   `}>Address</a>}
                     variant="outlined"
                     fullWidth
                     multiline
@@ -209,7 +209,7 @@ export default function UpdateUser() {
                   {form.isSubmitting ? (
                     <span>Loading...</span>
                   ) : (
-                    <span>ذخیره</span>
+                    <span>Save</span>
                   )}
                 </Button>
               </form>

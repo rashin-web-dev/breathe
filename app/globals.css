@@ -2,384 +2,168 @@
 @tailwind components;
 @tailwind utilities;
 
-* {
-  font-family: IRANYekanX-Regular;
-  -moz-font-feature-settings: "ss02";
-  -webkit-font-feature-settings: "ss02";
-  font-feature-settings: "ss02";
-  /*  
-  "& .muirtl-ahj2mt-MuiTypography-root" 
-    -moz-font-feature-settings: "ss03";
-    -webkit-font-feature-settings: "ss03";
-    font-feature-settings: "ss03"; */
+/* ===== BASE RESET & GLOBAL ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-feothing: grayscale;
 }
 
 body {
-  font-family: IRANYekanX-Regular;
-  orientation: landscape;
-  padding: 0 !important;
-}
-
-span {
-  font-family: IRANYekanX-Regular;
-}
-
-
-/* body {
+  font-family: "IRANYekanX-Regualar", "IRANYekanX-Regular", "Dana_Regular", system-ui, -apple-system, sans-serif;
+  direction: ltr;
+  text-align: right;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-    direction: rtl;
-}
-span
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
-} */
-
-@layer utilities {
-
-  /* Display Typography */
-  .DisplayXLarge {
-    font-size: 4.5rem;
-    line-height: 5rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-
-  .DisplayLarge {
-    font-size: 3rem;
-    line-height: 4rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-
-  .DisplayStandard {
-    font-size: 2.5rem;
-    line-height: 3rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-
-  .DisplaySmall {
-    font-size: 2rem;
-    line-height: 2.5rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-
-  .DisplayXSmall {
-    font-size: 1.5rem;
-    line-height: 1.75rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-
-  /* Title Typography */
-  .TitleLarge {
-    font-size: 1.75rem;
-    line-height: 2.25rem;
-    font-family: Dana_SemiBold;
-    font-weight: 700;
-  }
-
-  .TitleStandard {
-    font-size: 1.375rem;
-    line-height: 1.75rem;
-    font-family: Dana_Bold;
-    font-weight: 700;
-  }
-  .TitleStandard-2 {
-    font-size: 1.375rem;
-    line-height: 1.75rem;
-    font-family: Dana_Bold;
-    font-weight: 600;
-  }
-
-  .TitleSmall {
-    font-size: 1rem;
-    line-height: 1.625rem;
-    font-family: Dana_Bold;
-    font-weight: 600;
-  }
-
-  /* Label Typography */
-  .LabelXLarge-T {
-    font-size: 4.5rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-  .LabelXLarge-Tb {
-    font-size: 4.5rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 600;
-  }
-  .LabelXLarge-T2 {
-    font-size: 3.5rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 550;
-  }
-    .LabelXLarge-T3 {
-    font-size: 1.8rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 600;
-  }
-     .LabelXLarge-S {
-    font-size: 1.5rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 550;
-  }
-
-  .LabelXLarge-R {
-    font-size: 1.5rem;
-    line-height: 2rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 550;
-  }
-
-  .LabelLarge-S {
-    font-size: 1.2rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 500;
-  }
-
-  .LabelLarge-R {
-    font-size: 1rem;
-    line-height: 1.7rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 500;
-  }
-
-  .LabelStandard-S {
-    font-size: 2.875rem;
-    line-height: 4rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-    .LabelStandard-S2 {
-    font-size: 2.2rem;
-    line-height: 3rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-  
-
-  .LabelStandard-R {
-    font-size: 0.875rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 600;
-  }
-  .LabelStandard-R2 {
-    font-size: 0.875rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .LabelSmall-S {
-    font-size: 0.75rem;
-    line-height: 1rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-
-  .LabelSmall-R {
-    font-size: 0.75rem;
-    line-height: 1rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .LabelXSmall-S {
-    font-size: 0.625rem;
-    line-height: 0.875rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-
-  .LabelXSmall-R {
-    font-size: 0.625rem;
-    line-height: 0.875rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .Label2XSmall-S {
-    font-size: 0.5rem;
-    line-height: 0.875rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 600;
-  }
-
-  /* Paragraph Typography */
-  .ParagraphXLarge-S {
-    font-size: 1.25rem;
-    line-height: 1.875rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-
-  .ParagraphXLarge-R {
-    font-size: 1.25rem;
-    line-height: 1.875rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 600;
-  }
-
-  .ParagraphLarge-S2 {
-    font-size: 2rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 500;
-  }
-  .ParagraphLarge-S {
-    font-size: 1rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 500;
-  }
-
-  .ParagraphLarge-R {
-    font-size: 1rem;
-    line-height: 1.5rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .ParagraphStandard-S {
-    font-size: 0.875rem;
-    line-height: 1.375rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 400;
-  }
-
-  .ParagraphStandard-R {
-    font-size: 0.875rem;
-    line-height: 1.375rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .ParagraphSmall-S {
-    font-size: 0.75rem;
-    line-height: 1.25rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-
-  .ParagraphSmall-R {
-    font-size: 0.75rem;
-    line-height: 1.25rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
-
-  .ParagraphXSmall-S {
-    font-size: 0.625rem;
-    line-height: 1.125rem;
-    font-family: IRANYekanX-SemiBold;
-    font-weight: 600;
-  }
-
-  .ParagraphXSmall-R {
-    font-size: 0.625rem;
-    line-height: 1.125rem;
-    font-family: IRANYekanX-Regular;
-    font-weight: 400;
-  }
+  padding: 0;
+  background: #ffffff;
+  color: #171717;
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease;
 }
 
-/* .MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.mui-style-rtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root {
-  border-radius: 2rem !important;
-}
-.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-multiline.mui-style-rtl-byekmu-MuiInputBase-root-MuiOutlinedInput-root{
-  border-radius: 2rem !important;
-
-}
-.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-formControl.\!LabelSmall-R.\!text-\[\#7e8287\].mui-style-rtl-1cp8fbp-MuiInputBase-root-MuiOutlinedInput-root{
-  border-radius: 2rem !important;
-
+::selection {
+  background: rgba(85, 166, 48, 0.3);
+  color: #0C5240;
 }
 
-.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.mui-style-rtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root Mui-focused {
-    border-color: 'green' !important;
-}
-.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.muirtl-1wpj9ok-MuiInputBase-root-MuiOutlinedInput-root{
-  border-radius: 2rem !important;
-
-}
-.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-multiline.muirtl-byekmu-MuiInputBase-root-MuiOutlinedInput-root{
-  border-radius: 2rem !important;
-  
-} */
-
-.map {
-  height: 300px;
-  padding: 20px;
-  border-radius: 10px;
-}
-/* .leaflet-control-zoom.leaflet-bar.leaflet-control{
-  position: relative !important;
-    left: 32rem !important;
-} */
- /* fieldset.MuiOutlinedInput-notchedOutline.muirtl-1ll44ll-MuiOutlinedInput-notchedOutline{
-  background-color: white;
- } */
-
- .MuiFormControl-root.MuiFormControl-marginNormal.MuiFormControl-fullWidth.\!LabelStandard-R.text-white.muirtl-kett7e-MuiFormControl-root {
-    width: 100%;
-    background-color: white;
-    border-radius: 2rem;
+::moz-selection {
+  background: rgba(85, 166, 48, 0.3);
+  color: #0C5240;
 }
 
-.sc-cHqXqK.icKIcv {
-    background-color: aquamarine;
-}
-input{
-    font-size: 0.9rem !important;
-    line-height: 1rem !important;
-    font-family: IRANYekanX-SemiBold !important ;
-    font-weight: 600 !important;
-    margin-top: 0.5rem !important;
-    margin-right: 0.5rem !important;
-  }
-
-
-span.MuiTabs-indicator.muirtl-1ppfi9s-MuiTabs-indicator {
-    display: none;
+::placeholder {
+  color: #a3a3a3;
+  opacity: 1;
 }
 
-.leaflet-top.leaflet-left {
-    right: 1rem !important;
-    left: auto;
-}
-.leaflet-container.leaflet-touch.leaflet-retina.leaflet-fade-anim.leaflet-grab.leaflet-touch-drag.leaflet-touch-zoom {
-    z-index: 0 !important;
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-.mui{
-  color: black !important;
-  fill: black !important;
-  border-color: black !important;
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
 }
 
-hr{
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+::selection {
+  background: rgba(85, 166, 48, 0.3);
+  color: #0C5240;
+}
+
+::moz-selection {
+  background: rgba(85, 166, 48, 0.3);
+  color: #0C5240;
+}
+
+/* ===== SECTION DIVIDERS ===== */
+.section-divider-top {
+  position: relative;
+}
+
+.section-divider-top::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(85, 166, 48, 0.3) 20%,
+    rgba(85, 166, 48, 0.5) 50%,
+    rgba(85, 166, 48, 0.3) 80%,
+    transparent
+  );
+}
+
+.section-soft-bg {
+  background: #fafafa;
+  position: relative;
+}
+
+/* ===== GLOW UTILS ===== */
+.glow-accent {
+  box-shadow: 0 0 30px rgba(85, 166, 48, 0.25);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #0C5240, #55A630);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-hero {
+  background: linear-gradient(135deg, #0C5240 0%, #0F766E 50%, #0C5240 100%);
+  background-size: 200% auto;
+}
+
+.bg-gradient-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fafafa 50%, #ffffff 100%);
+}
+
+/* ===== FOCUS RING UTILITY ===== */
+.focus-ring:focus-visible {
+  outline: 2px solid #55A630;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ===== MUI OVERRIDES ===== */
+.MuiTabs-indicator {
+  display: none !important;
+}
+
+.MuiButton-root:active {
+  transform: scale(0.97);
+}
+
+.MuiInputBase-root.MuiOutlinedInput-root {
+  border-radius: 9999px !important;
+}
+
+.MuiFormControl-root.MuiFormControl-marginNormal {
+  width: 100%;
+}
+
+.MuiBadge-dot {
+  background-color: #55A630 !important;
+}
+
+.MuiCheckbox-root.Mui-checked {
+  color: #55A630 !important;
+}
+
+.MuiRadio-root.Mui-checked {
+  color: #55A630 !important;
+}
+
+.MuiSwitch-switchBase.Mui-checked {
+  color: #55A630 !important;
+}
+
+.MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track {
+  background-color: #55A630 !important;
+}
+
+hr {
   border-color: #55A630 !important;
-}
-hr.w-full.block.bg-\[\#7e8287\].my-4 {
-    border-color: rgb(235 238 241) !important;
-}
-
-span.MuiTabs-indicator.mui-style-rtl-1ppfi9s-MuiTabs-indicator {
-    display: none;
 }

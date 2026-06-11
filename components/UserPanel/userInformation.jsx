@@ -47,13 +47,13 @@ const UserInformation = () => {
         display: "none",
         fontFamily: "IRANYekanX-Regular !important",
       },
-      ".muirtl-bkrceb-MuiButtonBase-root-MuiPickersDay-root": {
+      ".muiltr-bkrceb-MuiButtonBase-root-MuiPickersDay-root": {
         fontFamily: "IRANYekanX-Regular !important",
       },
-      ".muirtl-1w13o7u-MuiTypography-root": {
+      ".muiltr-1w13o7u-MuiTypography-root": {
         fontFamily: "IRANYekanX-Regular !important",
       },
-      ".muirtl-1v994a0": {
+      ".muiltr-1v994a0": {
         fontFamily: "IRANYekanX-Regular !important",
       },
       // ".PrivatePickersFadeTransitionGroup-root  span.MuiTypography-caption": {
@@ -68,7 +68,7 @@ const UserInformation = () => {
     const adapter = {
       ...dateFns,
       getWeekdays() {
-        return ["ش", "ی", "د", "س", "چ", "پ", "ج"];
+        return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
       },
       // ...
     };
@@ -149,7 +149,7 @@ const UserInformation = () => {
       <Box className="flex mt-20 md:mt-28 ">
         {/* <SvgIcon name="userEdit" color={theme.palette.Base.main} size="24" /> */}
         <Box className="flex justify-center items-center mr-2 mb-6">
-          <Typography className="LabelLarge-S">اطلاعات شخصی </Typography>
+          <Typography className="LabelLarge-S">Personal Information </Typography>
         </Box>
       </Box>
       <Form {...methods}>
@@ -173,7 +173,7 @@ const UserInformation = () => {
                 //     ? true
                 //     : false
                 // }
-                label="نام"
+                label="Name"
               />
               <RHFTextField
                 InputProps={{
@@ -190,10 +190,10 @@ const UserInformation = () => {
                 //     ? true
                 //     : false
                 // }
-                label="نام خانوادگی"
+                label="Last Name"
               />
               <Typography className="LabelSmall-S mb-3 mt-[1px]">
-                تاریخ تولد
+                Birth Date
               </Typography>
 
 
@@ -202,7 +202,7 @@ const UserInformation = () => {
                 render={({ field: { ref, ...field } }) => {
                   return (
                     <FormControl className="w-full LabelStandard-S ">
-                      <div dir="rtl">
+                      <div dir="ltr">
                         {/* <LocalizationProvider
                           dateAdapter={AdapterDateFnsJalali}
                         >
@@ -377,7 +377,7 @@ const UserInformation = () => {
                 id={"filled-disabled"}
                 margin="none"
                 // disabled={true}
-                label="ایمیل"
+                label="Email"
               />
               
 
@@ -394,7 +394,7 @@ const UserInformation = () => {
                 className="shadow-none bg-Core-1 h-10  justify-center mb-28  mt-[40px]"
                 type="submit"
               >
-                <Typography variant="button">ذخیره</Typography>
+                <Typography variant="button">Save</Typography>
               </Button>
             </Grid>
           </Grid>

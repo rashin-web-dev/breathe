@@ -1,303 +1,521 @@
+"use client";
+
 import * as React from "react";
-import AppBar from "@mui/material/AppBar";
-import Box from "@mui/material/Box";
-import Toolbar from "@mui/material/Toolbar";
-import IconButton from "@mui/material/IconButton";
-import Typography from "@mui/material/Typography";
-import Menu from "@mui/material/Menu";
-import MenuIcon from "@mui/icons-material/Menu";
-import Container from "@mui/material/Container";
-import Button from "@mui/material/Button";
-import MenuItem from "@mui/material/MenuItem";
-import AdbIcon from "@mui/icons-material/Adb";
+import { useState, useEffect } from "react";
+import { useRouter, usePathname } from "next/navigation";
+import { motion, AnimatePresence } from "framer-motion";
 import theme from "@/ui/Theme/theme";
-import CloseIcon from "@mui/icons-material/Close";
-import RoomIcon from "@mui/icons-material/Room";
-import AccessTimeIcon from "@mui/icons-material/AccessTime";
-import HeadphonesIcon from "@mui/icons-material/Headphones";
-import { useRouter } from "next/navigation";
-import { AnimateMenu } from "./animate_menu";
-import { motion } from "framer-motion";
 import { Token } from "@/utils/helperFunctions";
+import { Close, Info, Phone, Mail, MapPin, Clock } from "@mui/icons-material";
+import {
+  AppBar,
+  Box,
+  Toolbar,
+  IconButton,
+  Typography,
+  Button,
+  Drawer,
+  Container,
+  Fade,
+  Chip,
+  Divider,
+  List,
+  ListItem,
+  ListItemButton,
+  ListItemText,
+} from "@mui/material";
+import InfoIcon from "@mui/icons-material/Info";
+import MenuIcon from "@mui/icons-material/Menu";
+import Link from "next/link";
 
-// const pages = ["وبلاگ", "تماس با ما", "درباره ما"];
-const pages = [
-  { name: "خدمات", route: "/service" },
-  { name: "درباره ما", route: "/about-us" },
-  { name: "تماس با ما", route: "/contact-us" },
-  { name: "وبلاگ", route: "/blog" },
+const navLinks = [
+  { name: "Home", route: "/" },
+  { name: "Services", route: "/service" },
+  { name: "About Us", route: "/about-us" },
+  { name: "Contact", route: "/contact-us" },
 ];
-const routes = ["blog", "contact-us", "about-us"];
-// const pages = ["تست روانشناسی", "نتایج", "وبلاگ", "تماس با ما", "درباره ما"];
-const settings = ["Profile", "Account", "Dashboard", "Logout"];
 
-const variants = {
-  hidden: {  opacity: 0, x: -200 },
-  visible: {
-    opacity: 1,
-    x: 0,
-    transition: { type: "spring", stiffness: 100, damping: 20 },
-  },
-  exit: {
-    opacity: 0,
-    x: -200,
-    transition: { type: "linear", stiffness: 100, damping: 20 },
-  }, // Added exit animation
-};
+const contactInfo = [
+  { icon: <span style={{ fontSize: "0.9rem" }}>📞</span>, label: "021-12345678", href: "tel:02112345678" },
+  { icon: <span style={{ fontSize: "0.9rem" }}>✉</span>, label: "info@tanafose.ir", href: "mailto:info@tanafose.ir" },
+  { icon: <span style={{ fontSize: "1rem" }}>📍</span>, label: "Tehran, Saadat Abad", href: "#" },
+  { icon: <span style={{ fontSize: "0.9rem" }}>🕐</span>, label: "Sat-Thu 7AM-6PM", href: "#" },
+];
 
-function Header() {
+export default function Header() {
   const router = useRouter();
-  const [anchorElNav, setAnchorElNav] = React.useState(null);
-  const [anchorElUser, setAnchorElUser] = React.useState(null);
-  const [info, setInfo] = React.useState(false);
+  const pathname = usePathname();
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [userLogin, setUserLogin] = React.useState(false);
+  const [infoOpen, setInfoOpen] = useState(false);
 
-  const handleOpenNavMenu = (event) => {
-    setAnchorElNav(event.currentTarget);
-  };
-  const handleOpenUserMenu = (event) => {
-    setAnchorElUser(event.currentTarget);
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 20);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    if (typeof window !== "undefined" && Token()) setUserLogin(true);
+  }, []);
+
+  const isActive = (route) => {
+    if (route === "/") return pathname === "/";
+    return pathname.startsWith(route);
   };
 
-  const handleCloseNavMenu = () => {
-    setAnchorElNav(null);
-  };
+  const buttonText = userLogin ? "Dashboard" : "Get Started";
+  const buttonRoute = userLogin ? "/auth/user-panel" : "/auth";
 
-  const handleCloseUserMenu = () => {
-    setAnchorElUser(null);
-  };
-  const handleOpenInfo = () => {
-    setInfo(true);
-  };
-
-  React.useEffect(() => {
-    console.log(Token());
-    console.log(userLogin);
-    if (Token()) {
-      setUserLogin(true);
-    }
-  }, [Token, userLogin]);
-
-  const buttonText = userLogin ? "پنل کاربری" : "ورود / عضویت";
-  const buttonRoute = userLogin ? "/auth/user-panel" : "/auth"; 
   return (
     <>
-      {info && (
-        <motion.div
-          initial="hidden"
-          animate="visible"
-          exit="exit" // Animate to the exit state when info becomes false
-          variants={variants}
-          className="z-[1000]  left-0  top-0 h-screen fixed bg-[#0D3329CC] !backdrop-blur-[0px] w-[55%] "
-        >
-          <CloseIcon
-            onClick={() => setInfo(false)}
-            sx={{
-              margin: "1rem",
-              color: theme.palette.core.dark,
-              fontSize: "2.5rem",
-              cursor: "pointer",
-            }}
-          />
-          <Typography
-            className="!LabelStandard-S !text-white !mx-8 !my-[20%] text-center !mb-0"
-            sx={{
-              margin: "0 auto",
-            }}
-          >
-            همین امروز با یکی از کارشناسان ما در ارتباط باشید
-          </Typography>
-          <Box className=" mt-16 flex justify-between mx-8 child:items-baseline child:justify-center child:gap-4">
-            <Box className="flex  max-w-[10.5rem]">
-              <RoomIcon
-                sx={{
-                  fontSize: "2.5rem",
-
-                  color: theme.palette.core.dark,
-                }}
-                className=" mx-auto"
-              />
-              <Box>
-                <Typography className="!text-white !ParagraphXLarge-R !mb-2">
-                  آدرس دفتر
-                </Typography>
-                <Typography className="!text-white !LabelLarge-R">
-                  تهران - سعادت آباد میدان کاج
-                </Typography>
-              </Box>
-            </Box>
-            <Box className="flex justify-center items-center max-w-[11rem]">
-              <AccessTimeIcon
-                sx={{
-                  fontSize: "2.5rem",
-
-                  color: theme.palette.core.dark,
-                }}
-                className=" mx-auto"
-              />
-              <Box>
-                <Typography className="!text-white !ParagraphXLarge-R">
-                  ساعات کاری
-                </Typography>
-                <Typography className="!text-white !LabelLarge-R">
-                  شنبه تا پنجشنبه ۷ صبح الی ۶ عصر
-                </Typography>
-              </Box>
-            </Box>
-            <Box className="flex justify-center items-center max-w-[14rem]">
-              <HeadphonesIcon
-                sx={{
-                  fontSize: "2.5rem",
-
-                  color: theme.palette.core.dark,
-                }}
-                className=" mx-auto"
-              />
-              <Box>
-                <Typography className="!text-white !ParagraphXLarge-R">
-                  شماره‌های تماس
-                </Typography>
-                <Typography className="!text-white !LabelLarge-R">
-                  تلفن: ۱۲۳۴۵۶۷۸-۰۲۱ موبایل: ۰۹۱۲۳۴۵۶۷۸
-                </Typography>
-              </Box>
-            </Box>
-          </Box>
-        </motion.div>
-      )}
-      <Box
-        className={`text-md w-full 
-          
-        }`}
-      >
-        <AppBar
-          className={` z-[999] !bg-[#ffffffb3] !backdrop-blur-[9px] !text-[${theme.palette.Base.dark}] !shadow-none !h-auto !absolute top-8 `}
-          position="static"
+      {/* Top-bar */}
+      <Fade in timeout={{ enter: 800, exit: 200 }}>
+        <Box
+          sx={{
+            bgcolor: theme.palette.dark.main,
+            color: "white",
+            position: "relative",
+            zIndex: 1100,
+            borderBottom: "1px solid rgba(255,255,255,0.08)",
+            width:"100%"
+          }}
         >
           <Container maxWidth="xl">
-            <Toolbar disableGutters>
-              <AdbIcon sx={{ display: { xs: "none", md: "flex" }, mr: 1 }} />
-              <Typography
-                variant="h6"
-                noWrap
-                component="a"
-                href="/"
-                sx={{
-                  mr: 2,
-                  display: { xs: "none", md: "flex" },
-                  fontFamily: "monospace",
-                  fontWeight: 700,
-                  letterSpacing: ".3rem",
-                  color: theme.palette.Base.dark,
-                  textDecoration: "none",
-                }}
-              >
-                LOGO
-              </Typography>
-
-              <Box sx={{ flexGrow: 1, display: { xs: "flex", md: "none" } }}>
-                <AnimateMenu pages={pages} />
-              </Box>
-              <AdbIcon sx={{ display: { xs: "flex", md: "none" }, mr: 1 }} />
-              <Typography
-                variant="h5"
-                noWrap
-                component="a"
-                href="/"
-                sx={{
-                  mr: 2,
-                  display: { xs: "flex", md: "none" },
-                  flexGrow: 1,
-                  fontFamily: "monospace",
-                  fontWeight: 700,
-                  letterSpacing: ".3rem",
-                  color: theme.palette.Base.dark,
-                  textDecoration: "none",
-                }}
-              >
-                LOGO
-              </Typography>
-              <Box sx={{ flexGrow: 1, display: { xs: "none", md: "flex" } }}>
-                {pages.map((page) => (
-                  <Button
-                    key={page.name}
-                    className="!TitleSmall !hover:underline"
-                    onClick={() => {
-                      handleCloseNavMenu, router.push(page.route);
-                    }}
+            <Box
+              sx={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                py: 0.5,
+                gap: 2,
+                flexWrap: "wrap",
+              }}
+            >
+              <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, flexWrap: "wrap", direction: "rtl" }}>
+                {contactInfo.map((item, idx) => (
+                  <Box
+                    key={idx}
+                    component="a"
+                    href={item.href}
                     sx={{
-                      my: 4,
-                      color: theme.palette.Base.dark,
-                      display: "block",
-                      marginLeft: 2,
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 0.5,
+                      color: "rgba(255,255,255,0.8)",
+                      textDecoration: "none",
+                      fontSize: "0.75rem",
+                      transition: "color 0.2s",
+                      "&:hover": { color: "#55A630" },
                     }}
                   >
-                    {page.name}
-                  </Button>
+                    <Box sx={{ display: "flex", alignItems: "center", fontSize: "0.85rem" }}>{item.icon}</Box>
+                    <Typography variant="caption" sx={{ fontSize: "0.72rem", fontWeight: 400, color: "inherit" }}>
+                      {item.label}
+                    </Typography>
+                  </Box>
                 ))}
               </Box>
-              <Box sx={{ flexGrow: 0 }} className=" md:flex items-center">
-                <Menu
-                  sx={{ mt: "45px" }}
-                  id="menu-appbar"
-                  anchorEl={anchorElUser}
-                  anchorOrigin={{
-                    vertical: "top",
-                    horizontal: "right",
-                  }}
-                  keepMounted
-                  transformOrigin={{
-                    vertical: "top",
-                    horizontal: "right",
-                  }}
-                  open={Boolean(anchorElUser)}
-                  onClose={handleCloseUserMenu}
-                >
-                  {settings.map((setting) => (
-                    <MenuItem key={setting} onClick={handleCloseUserMenu}>
-                      <Typography sx={{ textAlign: "center" }}>
-                        {setting}
-                      </Typography>
-                    </MenuItem>
-                  ))}
-                </Menu>
-
-                <Button
-                  onClick={() => router.push(buttonRoute)}
-                  className={` w-32 !ParagraphStandard-R  hidden md:block  !py-4 !my-2 md:!mt-0  !rounded-[2rem] !shadow-lg !shadow-[#55A630]`}
-                  variant="contained"
-                  type="submit"
+              <Box sx={{ display: "flex", gap: 1, alignItems: "center" }}>
+                <Chip
+                  size="small"
+                  label="24/7 Support Available"
                   sx={{
-                    "&:hover": {
-                      boxShadow: "0 25px 50px -12px rgb(0 0 0 / 0.25)",
-                    },
-                    // mt: 2,
-                    backgroundColor: theme.palette.core.dark,
+                    bgcolor: "rgba(85,166,48,0.2)",
+                    color: "#86efac",
+                    fontSize: "0.7rem",
+                    height: 22,
+                    "& .MuiChip-label": { px: 1 },
+                    display: { xs: "none", sm: "flex" },
+                  }}
+                />
+                <IconButton
+                  size="small"
+                  onClick={() => setInfoOpen(true)}
+                  sx={{
+                    color: "rgba(255,255,255,0.8)",
+                    "&:hover": { color: "#55A630", bgcolor: "rgba(85,166,48,0.15)" },
                   }}
                 >
-                  {buttonText}
-                </Button>
-
-                <Box className="m-auto mr-12 hidden md:block">
-                  <MenuIcon
-                    onClick={handleOpenInfo}
-                    color={theme.palette.Base.dark}
-                    fontSize="large"
-                    sx={{
-                      padding: "0",
-                      color: theme.palette.Base.dark,
-                    }}
-                  />
-                </Box>
-
-                {/* </IconButton> */}
+                  <InfoIcon fontSize="inherit" sx={{ fontSize: "0.95rem" }} />
+                </IconButton>
               </Box>
-            </Toolbar>
+            </Box>
           </Container>
-        </AppBar>
-      </Box>
+        </Box>
+      </Fade>
+
+      {/* Main Navbar */}
+      <AppBar
+        position="fixed"
+        elevation={0}
+        sx={{
+          top: "26px",
+          zIndex: 1050,
+          bgcolor: scrolled ? "rgba(255,255,255,0.92)" : "rgba(255,255,255,0.7)",
+          backdropFilter: scrolled ? "blur(20px) saturate(180%)" : "blur(12px)",
+          WebkitBackdropFilter: scrolled ? "blur(20px) saturate(180%)" : "blur(12px)",
+          borderBottom: scrolled ? "1px solid rgba(0,0,0,0.06)" : "1px solid rgba(0,0,0,0.04)",
+          transition: "all 0.35s cubic-bezier(0.4, 0, 0.2, 1)",
+          boxShadow: scrolled ? "0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02)" : "none",
+        }}
+      >
+        <Container maxWidth="xl">
+          <Toolbar
+            sx={{
+              justifyContent: "space-between",
+              px: { xs: 0, md: 1 },
+              py: 0.5,
+              minHeight: { xs: 64, md: 72 },
+            }}
+          >
+            {/* Logo */}
+            <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
+              <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "0.75rem", marginTop: "0.5rem" }}>
+                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
+                  <Box
+                    sx={{
+                      width: 38,
+                      height: 38,
+                      borderRadius: "12px",
+                      background: "linear-gradient(135deg, #0C5240, #55A630)",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      color: "white",
+                      fontWeight: 700,
+                      fontSize: "1.2rem",
+                      boxShadow: "0 4px 12px rgba(85,166,48,0.3)",
+                    }}
+                  >
+                    T
+                  </Box>
+                  <Box sx={{ display: { xs: "none", sm: "block" } }}>
+                    <Typography
+                      component="span"
+                      sx={{
+                        fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
+                        fontSize: "1.25rem",
+                        fontWeight: 700,
+                        color: theme.palette.dark.main,
+                        letterSpacing: "-0.01em",
+                        lineHeight: 1.1,
+                      }}
+                    >
+                      Tanafose
+                    </Typography>
+                    <Typography
+                      component="span"
+                      sx={{
+                        fontFamily: "Dana_Medium, IRANYekanX-Medium, system-ui",
+                        fontSize: "0.8rem",
+                        fontWeight: 500,
+                        color: theme.palette.text.secondary,
+                        display: "block",
+                        lineHeight: 1,
+                        marginTop: "-1px",
+                      }}
+                    >
+                      2 Bare
+                    </Typography>
+                  </Box>
+                </motion.div>
+              </Link>
+            </Box>
+
+            {/* Desktop Navigation */}
+            <Box
+              sx={{
+                display: { xs: "none", lg: "flex" },
+                alignItems: "center",
+                gap: 0.5,
+                bgcolor: "rgba(246,247,248,0.6)",
+                px: 1.5,
+                py: 0.5,
+                borderRadius: "9999px",
+                border: "1px solid rgba(0,0,0,0.06)",
+              }}
+            >
+              {navLinks.map((link) => (
+                <Link key={link.route} href={link.route} style={{ textDecoration: "none", borderRadius: "9999px" }}>
+                  <Button
+                    sx={{
+                      borderRadius: "9999px",
+                      px: 2.5,
+                      py: 0.75,
+                      fontSize: "0.9rem",
+                      fontWeight: isActive(link.route) ? 600 : 400,
+                      color: isActive(link.route) ? theme.palette.primary.main : theme.palette.text.secondary,
+                      bgcolor: isActive(link.route) ? "rgba(85,166,48,0.1)" : "transparent",
+                      transition: "all 0.25s ease",
+                      minWidth: "auto",
+                      whiteSpace: "nowrap",
+                      "&:hover": {
+                        bgcolor: isActive(link.route) ? "rgba(85,166,48,0.15)" : "rgba(0,0,0,0.04)",
+                        color: theme.palette.primary.main,
+                      },
+                    }}
+                  >
+                    {link.name}
+                  </Button>
+                </Link>
+              ))}
+            </Box>
+
+            {/* Right actions */}
+            <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
+              <Button
+                variant="contained"
+                onClick={() => router.push(buttonRoute)}
+                sx={{
+                  borderRadius: "9999px",
+                  px: 3,
+                  py: 1,
+                  fontSize: "0.9rem",
+                  fontWeight: 500,
+                  background: "linear-gradient(135deg, #55A630 0%, #3D7A1C 100%)",
+                  boxShadow: "0 4px 14px rgba(85,166,48,0.35)",
+                  transition: "all 0.3s ease",
+                  "&:hover": {
+                    boxShadow: "0 8px 24px rgba(85,166,48,0.45)",
+                    transform: "translateY(-1px)",
+                    background: "linear-gradient(135deg, #73C149 0%, #55A630 100%)",
+                  },
+                  display: { xs: "none", md: "inline-flex" },
+                }}
+              >
+                {buttonText}
+              </Button>
+
+              <IconButton
+                onClick={() => setMobileOpen(true)}
+                sx={{
+                  display: { xs: "flex", lg: "none" },
+                  color: theme.palette.text.primary,
+                  bgcolor: "rgba(246,247,248,0.8)",
+                  border: "1px solid rgba(0,0,0,0.08)",
+                  p: 1,
+                  "&:hover": {
+                    bgcolor: "rgba(85,166,48,0.08)",
+                    border: "1px solid rgba(85,166,48,0.3)",
+                  },
+                }}
+              >
+                <MenuIcon fontSize="inherit" />
+              </IconButton>
+            </Box>
+          </Toolbar>
+        </Container>
+      </AppBar>
+
+      {/* Mobile Drawer */}
+      <AnimatePresence>
+        {mobileOpen && (
+          <Drawer
+            anchor="left"
+            open={mobileOpen}
+            onClose={() => setMobileOpen(false)}
+            PaperProps={{
+              sx: {
+                width: { xs: "85vw", sm: 380 },
+                bgcolor: "rgba(255,255,255,0.98)",
+                backdropFilter: "blur(20px)",
+                borderLeft: "1px solid rgba(0,0,0,0.06)",
+              },
+            }}
+            transitionDuration={{ enter: 350, exit: 250 }}
+          >
+            <Box sx={{ p: 3, pb: 1 }}>
+              <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "center", mb: 3 }}>
+                <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
+                  <Box
+                    sx={{
+                      width: 36,
+                      height: 36,
+                      borderRadius: "10px",
+                      background: "linear-gradient(135deg, #0C5240, #55A630)",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      color: "white",
+                      fontWeight: 700,
+                      fontSize: "1rem",
+                    }}
+                  >
+                    T
+                  </Box>
+                  <Typography sx={{ fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui", fontSize: "1.2rem", fontWeight: 700, color: theme.palette.dark.main }}>
+                    Tanafose 2 Bare
+                  </Typography>
+                </Box>
+                <IconButton onClick={() => setMobileOpen(false)} sx={{ color: theme.palette.text.secondary }}>
+                  <Close />
+                </IconButton>
+              </Box>
+              <Divider sx={{ mb: 1 }} />
+            </Box>
+
+            <List sx={{ px: 2, pt: 1 }}>
+              {navLinks.map((link) => (
+                <ListItem key={link.route} disablePadding sx={{ mb: 0.5 }}>
+                  <ListItemButton
+                    onClick={() => {
+                      router.push(link.route);
+                      setMobileOpen(false);
+                    }}
+                    sx={{
+                      borderRadius: "12px",
+                      py: 1.25,
+                      px: 2,
+                      bgcolor: isActive(link.route) ? "rgba(85,166,48,0.08)" : "transparent",
+                      color: isActive(link.route) ? theme.palette.primary.main : theme.palette.text.primary,
+                      fontWeight: isActive(link.route) ? 600 : 400,
+                      transition: "all 0.2s ease",
+                      "&:hover": { bgcolor: "rgba(85,166,48,0.06)" },
+                    }}
+                  >
+                    <ListItemText primary={link.name} primaryTypographyProps={{ sx: { fontSize: "1rem", fontWeight: isActive(link.route) ? 600 : 400 } }} />
+                    {isActive(link.route) && <Box sx={{ width: 6, height: 6, borderRadius: "50%", bgcolor: theme.palette.secondary.main }} />}
+                  </ListItemButton>
+                </ListItem>
+              ))}
+            </List>
+
+            <Divider sx={{ mx: 3, my: 2 }} />
+            <Box sx={{ px: 3, pb: 3 }}>
+              <Button
+                fullWidth
+                variant="contained"
+                onClick={() => {
+                  router.push(buttonRoute);
+                  setMobileOpen(false);
+                }}
+                sx={{ borderRadius: "9999px", py: 1.25, fontSize: "1rem", fontWeight: 500, background: "linear-gradient(135deg, #55A630, #3D7A1C)" }}
+              >
+                {buttonText}
+              </Button>
+              <Box sx={{ mt: 3, display: "flex", flexDirection: "column", gap: 1 }}>
+                {contactInfo.slice(0, 2).map((item, idx) => (
+                  <Box
+                    key={idx}
+                    component="a"
+                    href={item.href}
+                    sx={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 1,
+                      color: theme.palette.text.secondary,
+                      textDecoration: "none",
+                      fontSize: "0.85rem",
+                      py: 0.5,
+                    }}
+                  >
+                    <Box sx={{ color: theme.palette.secondary.main, display: "flex" }}>{item.icon}</Box>
+                    {item.label}
+                  </Box>
+                ))}
+              </Box>
+            </Box>
+          </Drawer>
+        )}
+      </AnimatePresence>
+
+      {/* Info Panel */}
+      <AnimatePresence>
+        {infoOpen && (
+          <>
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.3 }}
+              onClick={() => setInfoOpen(false)}
+              style={{ position: "fixed", inset: 0, backgroundColor: "rgba(12, 52, 41, 0.6)", backdropFilter: "blur(4px)", zIndex: 1200 }}
+            />
+            <motion.div
+              initial={{ x: "100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "100%" }}
+              transition={{ type: "spring", stiffness: 300, damping: 30 }}
+              style={{
+                position: "fixed",
+                top: 0,
+                right: 0,
+                height: "100vh",
+                width: "min(420px, 90vw)",
+                background: "linear-gradient(180deg, #0C5240 0%, #0F766E 50%, #0C4A35 100%)",
+                zIndex: 1300,
+                padding: "2rem",
+                display: "flex",
+                flexDirection: "column",
+                overflowY: "auto",
+              }}
+            >
+              <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "center", mb: 4 }}>
+                <Typography variant="h6" sx={{ fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui", color: "white", fontWeight: 700 }}>
+                  Contact Info
+                </Typography>
+                <IconButton onClick={() => setInfoOpen(false)} sx={{ color: "rgba(255,255,255,0.8)", "&:hover": { color: "white" } }}>
+                  <Close />
+                </IconButton>
+              </Box>
+
+              <Box sx={{ background: "rgba(255,255,255,0.08)", borderRadius: "1.5rem", p: 3, backdropFilter: "blur(10px)", border: "1px solid rgba(255,255,255,0.1)" }}>
+                <Typography sx={{ color: "rgba(255,255,255,0.9)", fontSize: "1.1rem", fontWeight: 500, lineHeight: 1.7, textAlign: "center", mb: 3 }}>
+                  Contact one of our specialists today
+                </Typography>
+
+                <Box sx={{ display: "flex", flexDirection: "column", gap: 2.5 }}>
+                  {contactInfo.map((item, idx) => (
+                    <Box
+                      key={idx}
+                      component="a"
+                      href={item.href}
+                      sx={{
+                        display: "flex",
+                        alignItems: "flex-start",
+                        gap: 1.5,
+                        color: "rgba(255,255,255,0.85)",
+                        textDecoration: "none",
+                        p: 1.5,
+                        borderRadius: "1rem",
+                        transition: "all 0.2s ease",
+                        "&:hover": { bgcolor: "rgba(255,255,255,0.06)", color: "white" },
+                      }}
+                    >
+                      <Box
+                        sx={{
+                          width: 40,
+                          height: 40,
+                          borderRadius: "12px",
+                          bgcolor: "rgba(85,166,48,0.2)",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          flexShrink: 0,
+                          color: "#86efac",
+                        }}
+                      >
+                        {item.icon}
+                      </Box>
+                      <Box>
+                        <Typography sx={{ fontSize: "0.8rem", fontWeight: 500, color: "rgba(255,255,255,0.55)", textTransform: "uppercase", letterSpacing: "0.05em", mb: 0.25 }}>
+                          {item.label}
+                        </Typography>
+                        <Typography sx={{ fontSize: "0.95rem", fontWeight: 400, color: "rgba(255,255,255,0.95)" }}>
+                          {item.label}
+                        </Typography>
+                      </Box>
+                    </Box>
+                  ))}
+                </Box>
+              </Box>
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
     </>
   );
 }
-
-export default Header;

@@ -85,7 +85,7 @@ export default function ChangePassword() {
               onSubmit={form.handleSubmit}
               className=" child:min-w-[20rem] flex flex-col flex-wrap justify-between md:child:max-w-32"
             >
-              <div dir="rtl" className=" flex flex-col">
+              <div dir="ltr" className=" flex flex-col">
                 <TextField
                   InputProps={{
                     sx: { borderRadius: "2rem" },
@@ -110,7 +110,7 @@ export default function ChangePassword() {
                   autoComplete="new-password"
                   label={
                     <a className={`LabelSmall-S mr-2 my-auto   `}>
-                      رمز عبور فعلی
+                      Current Password
                     </a>
                   }
                   variant="outlined"
@@ -127,7 +127,7 @@ export default function ChangePassword() {
                   </span>
                 )}
               </div>
-              <div dir="rtl" className=" flex flex-col">
+              <div dir="ltr" className=" flex flex-col">
                 <TextField
                   InputProps={{
                     sx: { borderRadius: "2rem" },
@@ -152,7 +152,7 @@ export default function ChangePassword() {
                   autoComplete="new-password"
                   label={
                     <a className={`LabelSmall-S mr-2 my-auto   `}>
-                      رمز عبور جدید
+                      New Password
                     </a>
                   }
                   variant="outlined"
@@ -169,7 +169,7 @@ export default function ChangePassword() {
                   </span>
                 )}
               </div>
-              <div dir="rtl" className=" flex flex-col">
+              <div dir="ltr" className=" flex flex-col">
                 <TextField
                   InputProps={{
                     sx: { borderRadius: "2rem" },
@@ -195,7 +195,7 @@ export default function ChangePassword() {
                   autoComplete="new-password"
                   label={
                     <a className={`LabelSmall-S mr-2 my-auto   `}>
-                      تکرار رمز عبور جدید
+                      Confirm New Password
                     </a>
                   }
                   variant="outlined"
@@ -222,7 +222,7 @@ export default function ChangePassword() {
                 {form.isSubmitting ? (
                   <span>Loading...</span>
                 ) : (
-                  <span>ذخیره</span>
+                  <span>Save</span>
                 )}
               </Button>
             </form>

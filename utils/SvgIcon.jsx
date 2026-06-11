@@ -1776,7 +1776,7 @@ function SvgIcon({ name, color, size = 24, fill }) {
           />
         </svg>
       );
-    case "chartLine":
+    case "chaltrine":
       return (
         <svg
           width={size}
