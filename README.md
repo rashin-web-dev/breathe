@@ -27,7 +27,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - **Framer Motion** — Micro-interactions, scroll animations
 - **react-awesome-reveal** — Section reveal animations
 - **Farsi/Persian Typography** — IRANYekanX + Dana variable fonts
-- **ltr Layout** — Full right-to-left support with stylis-plugin-ltr
+- **ltr Layout** — Full right-to-left support with stylis-plugin-rtl
 
 ## Project Structure
 
