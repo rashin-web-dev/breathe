@@ -38,6 +38,7 @@
     "styled-components": "^6.1.13",
     "stylis-plugin-rtl": "^2.1.1",
     "sweetalert2": "^11.14.5",
+    "yaml": "^2.4.2",
     "yup": "^1.4.0",
     "zustand": "^5.0.1",
     "zustand-persist": "^0.4.0"
