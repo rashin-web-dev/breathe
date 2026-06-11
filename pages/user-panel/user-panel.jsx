@@ -23,7 +23,7 @@ export default function UserPanel() {
   }; 
   return (
     <Box
-      dir="rtl"
+      dir="ltr"
       className=" h-auto md:h-screen  !bg-[#F2F5F6]"
       sx={{
         display: "flex",
@@ -51,7 +51,7 @@ export default function UserPanel() {
                 } flex py-3 pr-8 items-center gap-4 justify-start cursor-pointer `}
               >
                 <FaUserCircle />
-                اطلاعات شخصی
+                Personal Information
               </li>
 
               <li
@@ -62,7 +62,7 @@ export default function UserPanel() {
                 } flex py-3 pr-8 items-center gap-4 justify-start cursor-pointer `}
               >
                 <KeyIcon fontSize="small" />
-                تغییر رمز عبور
+                Change Password
               </li>
 
               <li
@@ -73,7 +73,7 @@ export default function UserPanel() {
                 } flex py-3 pr-8 items-center gap-4 justify-start cursor-pointer `}
               >
                 <QuizIcon fontSize="small" />
-                <Link href="/">تست های روانشناسی</Link>
+                <Link href="/">Psychological Tests</Link>
               </li>
 
               <li
@@ -83,7 +83,7 @@ export default function UserPanel() {
                 } flex py-3 pr-8 items-center gap-4 justify-start cursor-pointer `}
               >
                 <AssignmentIndIcon fontSize="small" />
-                <Link href="/">نتیجه تست</Link>
+                <Link href="/">Test Result</Link>
               </li>
 
               <li
@@ -93,7 +93,7 @@ export default function UserPanel() {
                 } flex py-3 pr-8 items-center gap-4 justify-start cursor-pointer `}
               >
                 <LogoutIcon fontSize="small" />
-                <Link href="/">خروج</Link>
+                <Link href="/">Logout</Link>
               </li>
             </ul>
           </Box>

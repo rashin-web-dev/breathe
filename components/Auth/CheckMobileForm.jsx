@@ -49,17 +49,17 @@ export default function LoginForm() {
   return (
     <Box className="md:w-[30rem] md:h-auto md:shadow-md bg-white p-12 mb-16">
       <Typography className="!ParagraphLarge-S" gutterBottom>
-        سلام
+        Hello
       </Typography>
       <Typography className="!ParagraphStandard-R " gutterBottom>
-        لطفا برای ورود یا ثبت‌نام ، شماره موبایل خود را وارد کنید.
+        Please enter your mobile number to login or sign up.
       </Typography>
-      <form dir="rtl" onSubmit={handleSubmit}>
-        <div dir="rtl">
+      <form dir="ltr" onSubmit={handleSubmit}>
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>شماره موبایل</a>}
+            label={<a className={`LabelSmall-S mr-2   `}>Mobile Number</a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -78,9 +78,9 @@ export default function LoginForm() {
           variant="contained"
           type="submit"
           sx={{ mt: 2, backgroundColor: theme.palette.core.dark }}
-        >
-          ورود
-        </Button>
+>
+           Login
+         </Button>
       </form>
       <Box className=" flex flex-col gap-8 mt-16">
         <Box>
@@ -95,10 +95,10 @@ export default function LoginForm() {
             />
             <Box>
               <Typography className=" !LabelLarge-S !mb-2">
-                ساعات کاری
+                Working Hours
               </Typography>
               <Typography className=" !LabelStandard-R">
-                شنبه تا پنجشنبه ۷ صبح الی ۶ عصر
+                Saturday to Thursday 7 AM to 6 PM
               </Typography>
             </Box>
           </Box>
@@ -115,10 +115,10 @@ export default function LoginForm() {
             className=" mx-auto"
           />
           <Box>
-            <Typography className=" !LabelLarge-S !mb-2">آدرس دفتر</Typography>
-            <Typography className=" !LabelStandard-R">
-              تهران - سعادت آباد میدان کاج
-            </Typography>
+<Typography className=" !LabelLarge-S !mb-2">Office Address</Typography>
+              <Typography className=" !LabelStandard-R">
+                Tehran - Saadat Abad, Kash Square
+              </Typography>
           </Box>
         </Box>
       </Box>

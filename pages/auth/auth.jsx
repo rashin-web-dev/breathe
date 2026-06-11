@@ -55,8 +55,8 @@ useEffect(() => {
         className={` h-[21rem] w-full mx-4 md:mx-[12rem]`}
       >
         <Header />
-        <span className=" !text-[#333] LabelXLarge-T3 md:LabelStandard-S mx-4 lg:mx-[12rem] block mt-[14rem]   ">
-          ورود / ثبت نام
+          <span className=" !text-[#333] LabelXLarge-T3 md:LabelStandard-S mx-4 lg:mx-[12rem] block mt-[14rem]   ">
+          Login / Register
         </span>
       </Box>
 
@@ -67,7 +67,7 @@ useEffect(() => {
               <hr
                 className={`h-1 !bg-[${theme.palette.core.dark}] w-12 mt-2`}
               />
-              <Typography className="!ParagraphLarge-S">تماس با ما:</Typography>
+              <Typography className="!ParagraphLarge-S">Contact us:</Typography>
               <Typography
                 sx={{
                   color: theme.palette.core.dark,
@@ -78,9 +78,9 @@ useEffect(() => {
               </Typography>
             </Box>
           </Slide>
-          <Box className=" flex justify-start align-middle mt-6 gap-3">
+            <Box className=" flex justify-start align-middle mt-6 gap-3">
             <Typography className=" !LabelXLarge-R  !md:LabelXLarge-S  ">
-              بهترین راه رهایی
+              The best path to recovery
             </Typography>
             <Typography
               sx={{
@@ -88,17 +88,14 @@ useEffect(() => {
               }}
               className={`!LabelXLarge-R  !md:LabelXLarge-S`}
             >
-              همیشه گذر است
+              <em>It's always a journey</em>
             </Typography>
           </Box>
           <Typography className="!LabelLarge-R !mt-8">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            We provide evidence-based mental health services tailored to your needs.
           </Typography>
           <Typography className="!LabelLarge-R !mt-6 ">
-            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
-            استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله در
-            ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز می
-            باشد.
+            Our experienced team offers personalized therapy, assessments, and ongoing support to help you achieve lasting wellbeing.
           </Typography>
           <Box className="child:flex child:flex-wrap child:items-center child:gap-4 md:child:gap-16">
             <Box className="mt-8 mb-4 md:mb-0">
@@ -112,7 +109,7 @@ useEffect(() => {
                   className=" mx-auto"
                 />
                 <Typography className="!LabelLarge-R">
-                  لورم ایپسوم متن ساختگی
+                  Licensed professionals
                 </Typography>
               </Box>
               <Box className=" flex items-center gap-2">
@@ -125,7 +122,7 @@ useEffect(() => {
                   className=" mx-auto"
                 />
                 <Typography className="!LabelLarge-R">
-                  لورم ایپسوم متن ساختگی
+                  Personalized treatment plans
                 </Typography>
               </Box>
             </Box>
@@ -140,7 +137,7 @@ useEffect(() => {
                   className=" mx-auto"
                 />
                 <Typography className="!LabelLarge-R">
-                  لورم ایپسوم متن ساختگی
+                  Confidential and secure sessions
                 </Typography>
               </Box>
               <Box className=" flex items-center gap-2">
@@ -153,7 +150,7 @@ useEffect(() => {
                   className=" mx-auto"
                 />
                 <Typography className="!LabelLarge-R">
-                  لورم ایپسوم متن ساختگی
+                  Flexible scheduling
                 </Typography>
               </Box>
             </Box>
@@ -189,7 +186,7 @@ useEffect(() => {
           <hr className=" w-full bg-[#E1F3DB] mt-4" />
           <Box className="flex flex-wrap items-baseline gap-4">
             <Typography className="!LabelLarge-R !mt-6 ">
-              با ما در ارتباط باشید:
+              Get in touch:
             </Typography>
             <Box
               className="flex  gap-5 mt-4 mr-2   child:rounded-full

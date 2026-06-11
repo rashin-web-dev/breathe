@@ -17,26 +17,25 @@ export default function ContactUsForm() {
   return (
     <Box className="md:w-[24rem] md:h-[43rem] z-30 md:!shadow-lg bg-white p-12 rounded-bl-[4rem] rounded-tl-[4rem]">
       <Typography className="!ParagraphXLarge-R text-center !mb-6" gutterBottom>
-        تماس با ما
+        Contact Us
       </Typography>
       <Typography className="!ParagraphStandard-R text-center " gutterBottom>
-        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
-        از طراحان گرافیک است.
+        Lorem ipsum is placeholder text commonly used in design
       </Typography>
       {loginError && (
         <Typography color="error" variant="body2" gutterBottom>
           {loginError}
         </Typography>
       )}
-      <form dir="rtl" onSubmit={handleSubmit}>
-        <div dir="rtl">
+      <form dir="ltr" onSubmit={handleSubmit}>
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             style={{
               borderRadius: "2rem",
             }}
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>نام </a>}
+            label={<a className={`LabelSmall-S mr-2   `}>Name </a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -44,14 +43,14 @@ export default function ContactUsForm() {
             onChange={(e) => setFirstName(e.target.value)}
           />
         </div>
-        <div dir="rtl">
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             style={{
               borderRadius: "2rem",
             }}
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>نام ونام خانوادگی</a>}
+            label={<a className={`LabelSmall-S mr-2   `}>First and Last Name</a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -60,11 +59,11 @@ export default function ContactUsForm() {
           />
         </div>
 
-        <div dir="rtl">
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>ایمیل</a>}
+            label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -72,11 +71,11 @@ export default function ContactUsForm() {
             onChange={(e) => setEmail(e.target.value)}
           />
         </div>
-        <div dir="rtl">
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>موضوع</a>}
+            label={<a className={`LabelSmall-S mr-2   `}>Subject</a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -84,12 +83,12 @@ export default function ContactUsForm() {
             onChange={(e) => setSubject(e.target.value)}
           />
         </div>
-        <div dir="rtl">
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             multiline
             autoComplete="new-password"
-            label={<a className={`LabelSmall-S mr-2   `}>متن پیام</a>}
+            label={<a className={`LabelSmall-S mr-2   `}>Message Text</a>}
             variant="outlined"
             fullWidth
             margin="normal"
@@ -103,9 +102,9 @@ export default function ContactUsForm() {
           variant="contained"
           type="submit"
           sx={{ mt: 2, backgroundColor: theme.palette.core.dark }}
-        >
-          ارسال
-        </Button>
+>
+           Send
+         </Button>
       </form>
     </Box>
   );

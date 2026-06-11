@@ -91,19 +91,19 @@ export default function RegisterForm() {
   return (
     <Box className="md:w-[30rem] md:h-auto md:shadow-md bg-white p-12 mb-16">
       <Typography className="!ParagraphLarge-S" gutterBottom>
-        سلام
+        Hello
       </Typography>
       <Typography className="!ParagraphStandard-R " gutterBottom>
-        لطفا برای شروع تست ثبت نام کنید
+        Please sign up to start the test
       </Typography>
-      <form dir="rtl" onSubmit={form.handleSubmit}>
+      <form dir="ltr" onSubmit={form.handleSubmit}>
         {loginStep === 1 && (
           <>
-            <div dir="rtl">
+            <div dir="ltr">
               <TextField
                 InputProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
-                label={<a className={`LabelSmall-S mr-2   `}>نام</a>}
+                label={<a className={`LabelSmall-S mr-2   `}>Name</a>}
                 variant="outlined"
                 fullWidth
                 margin="normal"
@@ -121,11 +121,11 @@ export default function RegisterForm() {
               )}
               {/* <!-- Mobile input --> */}
             </div>
-            <div dir="rtl">
+            <div dir="ltr">
               <TextField
                 InputProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
-                label={<a className={`LabelSmall-S mr-2   `}>نام خانوادگی</a>}
+                label={<a className={`LabelSmall-S mr-2   `}>Last Name</a>}
                 variant="outlined"
                 fullWidth
                 margin="normal"
@@ -145,11 +145,11 @@ export default function RegisterForm() {
         {((loginStep === 0) ||
          ( loginStep === 1) ||
          ( loginStep === 2)) && (
-            <div dir="rtl">
+            <div dir="ltr">
               <TextField
                 InputProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
-                label={<a className={`LabelSmall-S mr-2   `}>شماره موبایل</a>}
+                label={<a className={`LabelSmall-S mr-2   `}>Mobile Number</a>}
                 variant="outlined"
                 fullWidth
                 margin="normal"
@@ -166,11 +166,11 @@ export default function RegisterForm() {
             </div>
           )}
         {loginStep === 1 && (
-          <div dir="rtl">
+          <div dir="ltr">
             <TextField
               InputProps={{ sx: { borderRadius: "2rem" } }}
               autoComplete="new-password"
-              label={<a className={`LabelSmall-S mr-2   `}>ایمیل</a>}
+              label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
               variant="outlined"
               fullWidth
               margin="normal"
@@ -189,7 +189,7 @@ export default function RegisterForm() {
         {(
          ( loginStep === 1) ||
          ( loginStep === 2)) && (
-            <div dir="rtl">
+            <div dir="ltr">
               <TextField
                 InputProps={{
                   sx: { borderRadius: "2rem" },
@@ -214,7 +214,7 @@ export default function RegisterForm() {
                 type={showPassword ? "text" : "password"}
                 className="!ParagraphSmall-R  !rounded-[2rem]"
                 autoComplete="new-password"
-                label={<a className={`LabelSmall-S mr-2   `}>رمز ورود</a>}
+                label={<a className={`LabelSmall-S mr-2   `}>Login Code</a>}
                 // type="password"
                 variant="outlined"
                 fullWidth
@@ -232,7 +232,7 @@ export default function RegisterForm() {
             </div>
           )}
         {loginStep === 1 && (
-          <div dir="rtl">
+          <div dir="ltr">
             <TextField
               InputProps={{
                 sx: { borderRadius: "2rem" },
@@ -257,7 +257,7 @@ export default function RegisterForm() {
               type={showPassword ? "text" : "password"}
               className="!ParagraphSmall-R  !rounded-[2rem]"
               autoComplete="new-password"
-              label={<a className={`LabelSmall-S mr-2   `}>تکراررمز ورود </a>}
+              label={<a className={`LabelSmall-S mr-2   `}>Repeat Login Code</a>}
               // type="password"
               variant="outlined"
               fullWidth
@@ -283,7 +283,7 @@ export default function RegisterForm() {
           type="submit"
           sx={{ mt: 2, backgroundColor: theme.palette.core.dark }}
         >
-          <span>ثبت نام</span>
+          <span>Sign Up</span>
         </Button>
       </form>
       <Box className=" flex flex-col gap-8 mt-16">
@@ -299,10 +299,10 @@ export default function RegisterForm() {
             />
             <Box>
               <Typography className=" !LabelLarge-S !mb-2">
-                ساعات کاری
+                Working Hours
               </Typography>
               <Typography className=" !LabelStandard-R">
-                شنبه تا پنجشنبه ۷ صبح الی ۶ عصر
+                Saturday to Thursday 7 AM to 6 PM
               </Typography>
             </Box>
           </Box>
@@ -319,10 +319,10 @@ export default function RegisterForm() {
             className=" mx-auto"
           />
           <Box>
-            <Typography className=" !LabelLarge-S !mb-2">آدرس دفتر</Typography>
-            <Typography className=" !LabelStandard-R">
-              تهران - سعادت آباد میدان کاج
-            </Typography>
+<Typography className=" !LabelLarge-S !mb-2">Office Address</Typography>
+              <Typography className=" !LabelStandard-R">
+                Tehran - Saadat Abad, Kash Square
+              </Typography>
           </Box>
         </Box>
       </Box>

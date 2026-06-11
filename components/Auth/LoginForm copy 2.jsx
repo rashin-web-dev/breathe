@@ -44,8 +44,8 @@ export default function LoginForm() {
       <Typography className="!ParagraphStandard-R " gutterBottom>
         لطفا برای شروع تست وارد شوید
       </Typography>
-      <form dir="rtl" onSubmit={form.handleSubmit}>
-        <div dir="rtl">
+      <form dir="ltr" onSubmit={form.handleSubmit}>
+        <div dir="ltr">
           <TextField
             InputProps={{ sx: { borderRadius: "2rem" } }}
             autoComplete="new-password"
@@ -65,7 +65,7 @@ export default function LoginForm() {
           )}
         </div>
 
-        <div dir="rtl">
+        <div dir="ltr">
           <TextField
             InputProps={{
               sx: { borderRadius: "2rem" },

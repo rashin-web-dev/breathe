@@ -1,47 +1,317 @@
 "use client";
-import { Box, Typography } from "@mui/material";
-import Image from "next/image";
-import theme from "@/ui/Theme/theme";
+import { Box, Typography, Avatar, Rating } from "@mui/material";
 import { Slide, Zoom } from "react-awesome-reveal";
+import theme from "@/ui/Theme/theme";
+import Image from "next/image";
 
-function Comments() {
+const testimonials = [
+  {
+    id: 1,
+    name: "Sara Moghadam",
+    role: "Clinical Psychologist",
+    avatar: "/images/service.jpg",
+    rating: 5,
+    review: "The professionalism and care I received was outstanding. The consultants truly understand individual needs and provide personalized treatment plans that make a real difference.",
+    date: "2 weeks ago",
+  },
+  {
+    id: 2,
+    name: "Dr. Gohar Yosnani Anzani",
+    role: "Senior Counselor",
+    avatar: "/images/psychologist.jpg",
+    rating: 5,
+    review: "An exceptional experience from start to finish. The team's dedication to mental wellness is evident in every interaction. Highly recommend for anyone seeking professional support.",
+    date: "1 month ago",
+  },
+  {
+    id: 3,
+    name: "Amir Rezaei",
+    role: "Client",
+    avatar: "/images/service.jpg",
+    rating: 5,
+    review: "Life-changing sessions that helped me overcome anxiety and build healthier coping mechanisms. The environment is welcoming and the approach is truly client-centered.",
+    date: "3 months ago",
+  },
+];
+
+function TestimonialCard({ testimonial, index }) {
+  const [hovered, setHovered] = React.useState(false);
+
   return (
-    <Box className="mb-16 mx-4 md:mx-[12rem] mt-4 flex flex-col justify-center items-center">
-      <Box className=" flex justify-start align-middle  gap-3 mb-8">
-        <Slide direction="down">
+    <Box
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      sx={{
+        position: "relative",
+        background: "white",
+        borderRadius: "1.5rem",
+        p: { xs: 3, md: 4 },
+        border: "1px solid rgba(0,0,0,0.06)",
+        boxShadow: hovered
+          ? "0 24px 48px -12px rgba(0,0,0,0.12)"
+          : "0 1px 3px rgba(0,0,0,0.04)",
+        transition: "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+        height: "100%",
+        display: "flex",
+        flexDirection: "column",
+        "&::after": {
+          content: '""',
+          position: "absolute",
+          bottom: 0,
+          left: "50%",
+          transform: hovered ? "translateX(-50%) scaleX(1)" : "translateX(-50%) scaleX(0)",
+          width: "50%",
+          height: "3px",
+          background: "linear-gradient(90deg, transparent, #55A630, transparent)",
+          transition: "transform 0.4s ease",
+          borderRadius: "0 0 1.5rem 1.5rem",
+        },
+      }}
+    >
+      {/* Quote mark */}
+      <Box
+        sx={{
+          fontSize: "3rem",
+          lineHeight: 1,
+          color: theme.palette.secondary.light,
+          fontFamily: "Georgia, serif",
+          mb: 1,
+          opacity: 0.8,
+        }}
+      >
+        "
+      </Box>
+
+      {/* Review text */}
+      <Typography
+        sx={{
+          fontSize: { xs: "0.95rem", md: "1rem" },
+          lineHeight: 1.8,
+          color: theme.palette.text.secondary,
+          flexGrow: 1,
+          mb: 3,
+          fontStyle: "italic",
+        }}
+      >
+        {testimonial.review}
+      </Typography>
+
+      {/* Rating */}
+      <Box sx={{ mb: 2.5 }}>
+        <Rating
+          value={testimonial.rating}
+          readOnly
+          precision={1}
+          size="small"
+          sx={{
+            "& .MuiRating-iconFilled": {
+              color: "#f59e0b",
+            },
+            "& .MuiRating-iconEmpty": {
+              color: "#e5e5e5",
+            },
+          }}
+        />
+      </Box>
+
+      {/* Author info */}
+      <Box sx={{ display: "flex", alignItems: "center", gap: 2, mt: "auto" }}>
+        <Avatar
+          src={testimonial.avatar}
+          alt={testimonial.name}
+          sx={{
+            width: 48,
+            height: 48,
+            border: "2px solid rgba(85,166,48,0.2)",
+          }}
+          imgProps={{
+            style: {
+              objectFit: "cover",
+            },
+          }}
+        />
+        <Box>
           <Typography
             sx={{
-              color: theme.palette.background.dark,
+              fontSize: "0.95rem",
+              fontWeight: 600,
+              color: theme.palette.text.primary,
+              lineHeight: 1.3,
             }}
-            className=" !LabelXLarge-R "
           >
-            نظرات افراد درباره{" "}
-            <span className="!text-[#55A630]">مشاوران ما</span>
+            {testimonial.name}
           </Typography>
-        </Slide>
-      </Box>
-      <Zoom>
-        <Typography className="!LabelStandard-R2  mt-2 max-w-[36rem] text-center">
-          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
-          از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه لازم است.
-        </Typography>
-      </Zoom>
-
-      <Box className="flex gap-3 -mt-8  justify-center items-center ">
-        <Image
-          className=" mt-16 w-[4rem] h-[4rem] rounded-full mb-2"
-          src="/images/service.jpg"
-          width="250"
-          height="250"
-          alt="service"
-        />
-        <Box className="mt-12">
-          <Typography className="!ParagraphLarge-R">سارا مقدم</Typography>
-          <Typography className="!LabelStandard-R">روانشناس بالینی</Typography>
+          <Typography
+            sx={{
+              fontSize: "0.8rem",
+              color: theme.palette.text.secondary,
+              lineHeight: 1.4,
+            }}
+          >
+            {testimonial.role}
+          </Typography>
         </Box>
+        <Typography
+          sx={{
+            ml: "auto",
+            fontSize: "0.75rem",
+            color: theme.palette.text.disabled,
+          }}
+        >
+          {testimonial.date}
+        </Typography>
       </Box>
     </Box>
   );
 }
 
-export default Comments;
+import React from "react";
+
+export default function Comments() {
+  return (
+    <Box
+      sx={{
+        py: { xs: 8, md: 12 },
+        background: "linear-gradient(180deg, #fafafa 0%, #ffffff 50%, #fafafa 100%)",
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      {/* Background decoration */}
+      <Box
+        sx={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: "1px",
+          background: "linear-gradient(90deg, transparent, rgba(85,166,48,0.2) 20%, rgba(85,166,48,0.4) 50%, rgba(85,166,48,0.2) 80%, transparent)",
+        }}
+      />
+
+      <Box
+        sx={{
+          maxWidth: "1200px",
+          mx: "auto",
+          px: { xs: 3, md: 6, lg: 8 },
+          position: "relative",
+          zIndex: 1,
+        }}
+      >
+        {/* Section header */}
+        <Box sx={{ textAlign: "center", mb: { xs: 6, md: 10 } }}>
+          <Slide direction="up">
+            <Box sx={{ mb: 2.5 }}>
+              <Typography
+                sx={{
+                  display: "inline-block",
+                  px: 3,
+                  py: 0.75,
+                  borderRadius: "9999px",
+                  background: "rgba(85,166,48,0.1)",
+                  color: theme.palette.secondary.main,
+                  fontSize: "0.8rem",
+                  fontWeight: 600,
+                  letterSpacing: "0.06em",
+                  mb: 2,
+                }}
+              >
+                TESTIMONIALS
+              </Typography>
+            </Box>
+          </Slide>
+
+          <Slide direction="up" delay={0.1}>
+            <Typography
+              sx={{
+                fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
+                fontSize: { xs: "2rem", md: "2.75rem", lg: "3rem" },
+                fontWeight: 700,
+                color: theme.palette.text.primary,
+                lineHeight: 1.2,
+                mb: 2,
+              }}
+            >
+              What Our Clients Say
+            </Typography>
+          </Slide>
+
+          <Slide direction="up" delay={0.2}>
+            <Typography
+              sx={{
+                maxWidth: "600px",
+                mx: "auto",
+                fontSize: { xs: "0.95rem", md: "1.05rem" },
+                color: theme.palette.text.secondary,
+                lineHeight: 1.7,
+              }}
+            >
+              Real experiences from people who have transformed their lives
+              through our mental health services.
+            </Typography>
+          </Slide>
+        </Box>
+
+        {/* Testimonials grid */}
+        <Box
+          sx={{
+            display: "grid",
+            gridTemplateColumns: {
+              xs: "1fr",
+              sm: "repeat(2, 1fr)",
+              lg: "repeat(3, 1fr)",
+            },
+            gap: { xs: 3, md: 4 },
+            maxWidth: "1200px",
+            mx: "auto",
+          }}
+        >
+          {testimonials.map((testimonial, idx) => (
+            <Slide direction="up" delay={idx * 0.15} key={testimonial.id}>
+              <TestimonialCard testimonial={testimonial} index={idx} />
+            </Slide>
+          ))}
+        </Box>
+
+        {/* Trust indicators */}
+        <Box
+          sx={{
+            display: "flex",
+            justifyContent: "center",
+            gap: { xs: 3, md: 5 },
+            mt: { xs: 8, md: 12 },
+            flexWrap: "wrap",
+          }}
+        >
+          {[
+            { value: "5000+", label: "Happy Clients" },
+            { value: "4.9", label: "Average Rating" },
+            { value: "25+", label: "Certified Experts" },
+          ].map((stat, idx) => (
+            <Box key={idx} sx={{ textAlign: "center" }}>
+              <Typography
+                sx={{
+                  fontSize: { xs: "1.5rem", md: "1.75rem" },
+                  fontWeight: 700,
+                  color: theme.palette.primary.main,
+                  fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
+                }}
+              >
+                {stat.value}
+              </Typography>
+              <Typography
+                sx={{
+                  fontSize: "0.85rem",
+                  color: theme.palette.text.secondary,
+                  fontWeight: 400,
+                }}
+              >
+                {stat.label}
+              </Typography>
+            </Box>
+          ))}
+        </Box>
+      </Box>
+    </Box>
+  );
+}

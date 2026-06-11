@@ -7,11 +7,11 @@ import rtlPlugin from 'stylis-plugin-rtl';
 import { prefixer } from 'stylis';
 
 export function StyledRoot({ children }) {
- const cacheRtl = createCache({
-   key: "mui-style-rtl",
+ const cacheltr = createCache({
+   key: "mui-style-ltr",
    stylisPlugins: [rtlPlugin],
  });
-  return <CacheProvider value={cacheRtl}>
+  return <CacheProvider value={cacheltr}>
      <ThemeProvider theme={theme}>
     
     {children}

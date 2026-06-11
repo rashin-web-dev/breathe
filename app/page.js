@@ -1,23 +1,19 @@
-
 import Landing from "@/pages/landing/landing";
-import Services from "@/components/services/services";
 import Info from "@/components/info/info";
-import Comments from "@/components/comments/comments";
 import Footer from "@/components/footer/footer";
+import CTASection from "@/components/sections/CTA";
 
-import './globals.css' 
-
+import './globals.css';
 
 const page = () => {
   return (
     <>
-        <Landing />
-        <Services/>
-        <Info/>
-        <Comments/>
-        <Footer/>
+      <Landing />
+      <Info />
+      <CTASection />
+      <Footer />
     </>
-  )
-}
+  );
+};
 
 export default page;
