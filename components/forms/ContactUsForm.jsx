@@ -15,7 +15,7 @@ export default function ContactUsForm() {
     event.preventDefault();
   };
   return (
-    <Box className="md:w-[24rem] md:h-[43rem] z-30 md:!shadow-lg bg-white p-12 rounded-bl-[4rem] rounded-tl-[4rem]">
+    <Box className="md:w-[24rem] md:h-[43rem] z-[1000] sticky md:!shadow-lg bg-white p-12 rounded-bl-[4rem] rounded-tl-[4rem]">
       <Typography className="!ParagraphXLarge-R text-center !mb-6" gutterBottom>
         Contact Us
       </Typography>

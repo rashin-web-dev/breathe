@@ -85,17 +85,17 @@ export default function CTASection() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7, delay: 0.2 }}
         >
-          <Typography
-            sx={{
-              fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-              fontSize: { xs: "2.25rem", sm: "3rem", md: "3.75rem", lg: "4rem" },
-              fontWeight: 700,
-              color: "white",
-              lineHeight: 1.15,
-              mb: 3,
-              textShadow: "0 4px 24px rgba(0,0,0,0.3)",
-            }}
-          >
+           <Typography
+             sx={{
+               fontFamily: "var(--font-roboto-Bold), system-ui",
+               fontSize: { xs: "2.25rem", sm: "3rem", md: "3.75rem", lg: "4rem" },
+               fontWeight: 700,
+               color: "white",
+               lineHeight: 1.15,
+               mb: 3,
+               textShadow: "0 4px 24px rgba(0,0,0,0.3)",
+             }}
+           >
             Ready to Begin Your Healing Journey?
           </Typography>
         </motion.div>

@@ -129,18 +129,18 @@ export default function PageHeader({ page = "about" }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.1 }}
         >
-          <Typography
-            sx={{
-              fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-              fontSize: { xs: "2rem", sm: "2.5rem", md: "3rem", lg: "3.5rem" },
-              fontWeight: 700,
-              color: theme.palette.text.primary,
-              lineHeight: 1.15,
-              letterSpacing: "-0.02em",
-              maxWidth: "800px",
-              mb: 2,
-            }}
-          >
+           <Typography
+             sx={{
+               fontFamily: "var(--font-roboto-Bold), system-ui",
+               fontSize: { xs: "2rem", sm: "2.5rem", md: "3rem", lg: "3.5rem" },
+               fontWeight: 700,
+               color: theme.palette.text.primary,
+               lineHeight: 1.15,
+               letterSpacing: "-0.02em",
+               maxWidth: "800px",
+               mb: 2,
+             }}
+           >
             {meta.label}
           </Typography>
         </motion.div>

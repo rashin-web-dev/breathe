@@ -107,15 +107,15 @@ function FeatureCard({ feature, index }) {
 
         {/* Content */}
         <Typography
-          sx={{
-            fontFamily: "Dana_SemiBold, IRANYekanX-SemiBold, system-ui",
-            fontSize: "1.1rem",
-            fontWeight: 600,
-            color: theme.palette.text.primary,
-            mb: 1.5,
-            lineHeight: 1.4,
-          }}
-        >
+           sx={{
+             fontFamily: "var(--font-roboto-SemiBold), system-ui",
+             fontSize: "1.1rem",
+             fontWeight: 600,
+             color: theme.palette.text.primary,
+             mb: 1.5,
+             lineHeight: 1.4,
+           }}
+         >
           {feature.title}
         </Typography>
 
@@ -220,16 +220,16 @@ export default function Info() {
           </Slide>
 
           <Slide direction="up" delay={0.1}>
-            <Typography
-              sx={{
-                fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                fontSize: { xs: "2rem", md: "2.75rem", lg: "3rem" },
-                fontWeight: 700,
-                color: theme.palette.text.primary,
-                lineHeight: 1.2,
-                mb: 2,
-              }}
-            >
+             <Typography
+               sx={{
+                 fontFamily: "var(--font-roboto-Bold), system-ui",
+                 fontSize: { xs: "2rem", md: "2.75rem", lg: "3rem" },
+                 fontWeight: 700,
+                 color: theme.palette.text.primary,
+                 lineHeight: 1.2,
+                 mb: 2,
+               }}
+             >
               Expert Mental Health Care
             </Typography>
           </Slide>

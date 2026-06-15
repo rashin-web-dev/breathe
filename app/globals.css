@@ -17,7 +17,7 @@ html {
 }
 
 body {
-  font-family: "IRANYekanX-Regualar", "IRANYekanX-Regular", "Dana_Regular", system-ui, -apple-system, sans-serif;
+  font-family: var(--font-roboto-Regular), system-ui, -apple-system, sans-serif;
   direction: ltr;
   text-align: right;
   margin: 0;

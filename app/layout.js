@@ -7,42 +7,42 @@ import "@/styles/fonts.css";
 import { StyledRoot } from './StyledRoot';
 
 export const SEO_CONFIG = {
-  siteName: "Tanafose 2 Bare",
-  siteUrl: "https://tanafose2bare.ir",
+  siteName: "Pause & Breathe",
+  siteUrl: "https://pause-breathe.ir",
   description: "Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.",
   keywords: ["mental health", "psychology", "therapy", "consultation", "wellness", "counseling", "online therapy", "psychological services"],
   ogImage: "/images/screen.jpg",
-  twitterHandle: "@tanafose2bare",
+  twitterHandle: "@pause-breathe",
 };
 
 // Default metadata for the site
 export const metadata = { 
   title: {
-    default: 'Tanafose 2 Bare — Professional Mental Health Services',
-    template: '%s | Tanafose 2 Bare'
+    default: 'Pause & Breathe — Professional Mental Health Services',
+    template: '%s | Pause & Breathe'
   }, 
   description: 'Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.', 
   keywords: ['mental health', 'psychology', 'therapy', 'consultation', 'wellness', 'counseling'],
-  authors: [{ name: 'Tanafose 2 Bare Team' }],
+  authors: [{ name: 'Pause & Breathe Team' }],
   openGraph: {
     type: 'website',
     locale: 'fa_IR',
-    url: 'https://tanafose2bare.ir',
-    siteName: 'Tanafose 2 Bare',
-    title: 'Tanafose 2 Bare — Professional Mental Health Services',
+    url: 'https://pause-breathe.ir',
+    siteName: 'Pause & Breathe',
+    title: 'Pause & Breathe — Professional Mental Health Services',
     description: 'Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.',
     images: [
       {
         url: '/images/screen.jpg',
         width: 1200,
         height: 630,
-        alt: 'Tanafose 2 Bare — Mental Health Services',
+        alt: 'Pause & Breathe — Mental Health Services',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tanafose 2 Bare',
+    title: 'Pause & Breathe',
     description: 'Professional mental health and psychological services.',
     images: ['/images/screen.jpg'],
   },
@@ -64,9 +64,9 @@ export default function RootLayout({ children }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
-    "name": "Tanafose 2 Bare",
+    "name": "Pause & Breathe",
     "description": "Professional mental health and psychological services",
-    "url": "https://tanafose2bare.ir",
+    "url": "https://pause-breathe.ir",
     "telephone": "021-12345678",
     "address": {
       "@type": "PostalAddress",
@@ -81,7 +81,7 @@ export default function RootLayout({ children }) {
   return ( 
     <html lang="fa" dir="ltr" suppressHydrationWarning>
       <head>
-        <link rel="canonical" href="https://tanafose2bare.ir" />
+        <link rel="canonical" href="https://pause-breathe.ir" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/images/screen.jpg" />

@@ -38,25 +38,25 @@ const UserInformation = () => {
 
   // console.log(profile);
 
-  const formats = {
-    monthShort: "MMMM",
-  };
-  const pr = {
-    sx: {
-      ".MuiDialogActions-root": {
-        display: "none",
-        fontFamily: "IRANYekanX-Regular !important",
-      },
-      ".muiltr-bkrceb-MuiButtonBase-root-MuiPickersDay-root": {
-        fontFamily: "IRANYekanX-Regular !important",
-      },
-      ".muiltr-1w13o7u-MuiTypography-root": {
-        fontFamily: "IRANYekanX-Regular !important",
-      },
-      ".muiltr-1v994a0": {
-        fontFamily: "IRANYekanX-Regular !important",
-      },
-      // ".PrivatePickersFadeTransitionGroup-root  span.MuiTypography-caption": {
+   const formats = {
+     monthShort: "MMMM",
+   };
+   const pr = {
+     sx: {
+       ".MuiDialogActions-root": {
+         display: "none",
+         fontFamily: "var(--font-roboto-Regular) !important",
+       },
+       ".muiltr-bkrceb-MuiButtonBase-root-MuiPickersDay-root": {
+         fontFamily: "var(--font-roboto-Regular) !important",
+       },
+       ".muiltr-1w13o7u-MuiTypography-root": {
+         fontFamily: "var(--font-roboto-Regular) !important",
+       },
+       ".muiltr-1v994a0": {
+         fontFamily: "var(--font-roboto-Regular) !important",
+       },
+       // ".PrivatePickersFadeTransitionGroup-root  span.MuiTypography-caption": {
       //   display: "none",
       // },
     },

@@ -37,7 +37,7 @@ function AboutUs() {
               />
             </Fade>
             <Slide direction="down" className="relative">
-              <Box className="flex shadow-md mt-4 justify-center gap-4 items-center relative pl-4 pr-2 md:py-1 bg-white w-fit -top-12 -left-28 md:-top-20 md:-left-[5rem]">
+              <Box className="flex shadow-md mt-4 justify-center gap-4 items-center relative pl-4 pr-2 md:py-1 bg-white w-fit -top-12 left-[3rem] md:-top-20 md:-left-[5rem]">
                 <Box>
                   <Typography
                     sx={{ color: theme.palette.core.dark }}

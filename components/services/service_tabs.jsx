@@ -95,16 +95,16 @@ function TabPanel({ children, value, index, ...other }) {
               />
             </Box>
 
-            <Box sx={{ flex: 1, textAlign: { xs: "center", md: "right" } }}>
-              <Typography
-                sx={{
-                  fontFamily: "Dana_SemiBold, IRANYekanX-SemiBold, system-ui",
-                  fontSize: "1.2rem",
-                  fontWeight: 600,
-                  color: theme.palette.secondary.main,
-                  mb: 1.5,
-                }}
-              >
+             <Box sx={{ flex: 1, textAlign: { xs: "center", md: "right" } }}>
+               <Typography
+                 sx={{
+                   fontFamily: "var(--font-roboto-SemiBold), system-ui",
+                   fontSize: "1.2rem",
+                   fontWeight: 600,
+                   color: theme.palette.secondary.main,
+                   mb: 1.5,
+                 }}
+               >
                 {treatments[index]?.title}
               </Typography>
               <Typography
@@ -142,14 +142,14 @@ function TabPanel({ children, value, index, ...other }) {
                       minWidth: "90px",
                     }}
                   >
-                    <Typography
-                      sx={{
-                        fontSize: "1.1rem",
-                        fontWeight: 700,
-                        color: theme.palette.primary.main,
-                        fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                      }}
-                    >
+                     <Typography
+                       sx={{
+                         fontSize: "1.1rem",
+                         fontWeight: 700,
+                         color: theme.palette.primary.main,
+                         fontFamily: "var(--font-roboto-Bold), system-ui",
+                       }}
+                     >
                       {stat.value}
                     </Typography>
                     <Typography

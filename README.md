@@ -1,4 +1,4 @@
-# Tanafose 2 Bare — Professional Mental Health Services
+# Pause & Breathe — Professional Mental Health Services
 
 A premium, modern landing page and business website for a professional mental health service provider. Built with Next.js 14, React, and Material-UI, featuring a stunning dark-themed hero, pricing cards, service tabs, premium footer, and smooth animations.
 

@@ -7,8 +7,8 @@ import { motion } from "framer-motion";
 const plans = [
   {
     name: "Individual Session",
-    price: "۱,۲۰۰,۰۰۰",
-    unit: "تومان",
+    price: "120",
+    unit: "€",
     period: "per session",
     description: "One-on-one therapy session with a certified psychologist",
     features: ["50-minute session", "Personalized treatment plan", "Follow-up notes", "Flexible scheduling"],
@@ -17,8 +17,8 @@ const plans = [
   },
   {
     name: "Package Plan",
-    price: "۴,۸۰۰,۰۰۰",
-    unit: "تومان",
+    price: "480",
+    unit: "€",
     period: "for 5 sessions",
     description: "Comprehensive therapy package for ongoing support",
     features: ["5 x 50-minute sessions", "Progress tracking", "24/7 chat support", "Priority scheduling", "Free assessment"],
@@ -27,8 +27,8 @@ const plans = [
   },
   {
     name: "Family Therapy",
-    price: "۲,۵۰۰,۰۰۰",
-    unit: "تومان",
+    price: "150",
+    unit: "€",
     period: "per session",
     description: "Family counseling sessions to strengthen relationships",
     features: ["90-minute session", "Up to 4 family members", "Communication tools", "Conflict resolution"],
@@ -77,16 +77,16 @@ export default function Services() {
           </Slide>
 
           <Slide direction="up" delay={0.1}>
-            <Typography
-              sx={{
-                fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                fontSize: { xs: "2rem", md: "2.75rem", lg: "3rem" },
-                fontWeight: 700,
-                color: theme.palette.text.primary,
-                lineHeight: 1.2,
-                mb: 2,
-              }}
-            >
+             <Typography
+               sx={{
+                 fontFamily: "var(--font-roboto-Bold), system-ui",
+                 fontSize: { xs: "2rem", md: "2.75rem", lg: "3rem" },
+                 fontWeight: 700,
+                 color: theme.palette.text.primary,
+                 lineHeight: 1.2,
+                 mb: 2,
+               }}
+             >
               About Our Services
             </Typography>
           </Slide>
@@ -120,12 +120,12 @@ export default function Services() {
             }}
           >
             <Box sx={{ color: theme.palette.secondary.main, fontSize: "1.1rem" }}>📞</Box>
-            <Typography sx={{ fontSize: "0.95rem", color: theme.palette.text.secondary }}>
-              Contact us:{" "}
-              <Box component="a" href="tel:02112345678" sx={{ color: theme.palette.primary.main, fontWeight: 600, textDecoration: "none" }}>
-                ۱۲۳۴۵۶۷۸ (۰۲۱)
-              </Box>
-            </Typography>
+             <Typography sx={{ fontSize: "0.95rem", color: theme.palette.text.secondary }}>
+               Contact us:{" "}
+               <Box component="a" href="tel:+493012345678" sx={{ color: theme.palette.primary.main, fontWeight: 600, textDecoration: "none" }}>
+                 +49 30 12345678
+               </Box>
+             </Typography>
           </Box>
         </Box>
 
@@ -203,15 +203,15 @@ export default function Services() {
                   )}
 
                   <Box sx={{ mb: 3, mt: plan.popular ? 2 : 0 }}>
-                    <Typography
-                      sx={{
-                        fontFamily: "Dana_SemiBold, IRANYekanX-SemiBold, system-ui",
-                        fontSize: "1.15rem",
-                        fontWeight: 600,
-                        color: theme.palette.text.primary,
-                        mb: 1,
-                      }}
-                    >
+                     <Typography
+                       sx={{
+                         fontFamily: "var(--font-roboto-SemiBold), system-ui",
+                         fontSize: "1.15rem",
+                         fontWeight: 600,
+                         color: theme.palette.text.primary,
+                         mb: 1,
+                       }}
+                     >
                       {plan.name}
                     </Typography>
                     <Typography
@@ -227,14 +227,14 @@ export default function Services() {
 
                   <Box sx={{ mb: 3 }}>
                     <Box sx={{ display: "flex", alignItems: "baseline", gap: 0.5, mb: 0.5 }}>
-                      <Typography
-                        sx={{
-                          fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                          fontSize: { xs: "2rem", md: "2.5rem" },
-                          fontWeight: 700,
-                          color: plan.popular ? theme.palette.secondary.main : theme.palette.text.primary,
-                        }}
-                      >
+                       <Typography
+                         sx={{
+                           fontFamily: "var(--font-roboto-Bold), system-ui",
+                           fontSize: { xs: "2rem", md: "2.5rem" },
+                           fontWeight: 700,
+                           color: plan.popular ? theme.palette.secondary.main : theme.palette.text.primary,
+                         }}
+                       >
                         {plan.price}
                       </Typography>
                       <Typography
