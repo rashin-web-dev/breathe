@@ -701,7 +701,7 @@ export default function Header() {
                             mb: 0.25,
                           }}
                         >
-                          {item.label}
+                          Contact
                         </Typography>
                         <Typography
                           sx={{
@@ -716,6 +716,28 @@ export default function Header() {
                     </Box>
                   ))}
                 </Box>
+              </Box>
+
+              <Box sx={{ mt: 4, pt: 3, borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+                <Typography
+                  sx={{
+                    fontSize: "0.75rem",
+                    color: "rgba(255,255,255,0.4)",
+                    textAlign: "center",
+                  }}
+                >
+                  Built by Rashin Web Dev — Full-Stack Product & MVP Development
+                </Typography>
+                <Typography
+                  sx={{
+                    fontSize: "0.7rem",
+                    color: "rgba(255,255,255,0.3)",
+                    textAlign: "center",
+                    mt: 0.5,
+                  }}
+                >
+                  https://www.rashin-web-dev.ir
+                </Typography>
               </Box>
             </motion.div>
           </>

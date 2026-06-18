@@ -398,14 +398,24 @@ export default function Footer() {
             gap: 2,
           }}
         >
-          <Typography
-            sx={{
-              fontSize: "0.8rem",
-              color: "rgba(255,255,255,0.35)",
-            }}
-          >
-            © 2026 Pause & Breathe. All rights reserved.
-          </Typography>
+          <Box sx={{ display: "flex", flexDirection: "column", gap: 0.5 }}>
+            <Typography
+              sx={{
+                fontSize: "0.8rem",
+                color: "rgba(255,255,255,0.35)",
+              }}
+            >
+              © 2026 Pause & Breathe. All rights reserved.
+            </Typography>
+            <Typography
+              sx={{
+                fontSize: "0.75rem",
+                color: "rgba(255,255,255,0.2)",
+              }}
+            >
+              Crafted by <Box component="span" sx={{ color: "#55A630", fontWeight: 500 }}>Rashin Web Dev</Box> — Full-Stack Product & MVP Development
+            </Typography>
+          </Box>
           <Box sx={{ display: "flex", gap: 3 }}>
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item, idx) => (
               <Link

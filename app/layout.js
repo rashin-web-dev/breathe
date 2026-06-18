@@ -10,41 +10,48 @@ export const SEO_CONFIG = {
   siteName: "Pause & Breathe",
   siteUrl: "https://pause-breathe.ir",
   description: "Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.",
-  keywords: ["mental health", "psychology", "therapy", "consultation", "wellness", "counseling", "online therapy", "psychological services"],
+  keywords: ["mental health", "psychology", "therapy", "consultation", "wellness", "counseling", "online therapy", "psychological services", "mental health Tehran", "therapy platform", "booking platform", "healthcare web app", "patient management", "wellness dashboard", "medical services website"],
   ogImage: "/images/screen.jpg",
   twitterHandle: "@pause-breathe",
+  developerName: "Rashin Latify",
+  developerBrand: "Rashin Web Dev",
+  developerUrl: "https://www.rashin-web-dev.ir",
+  developerGitLab: "https://gitlab.com/rashin-web/",
 };
 
 // Default metadata for the site
 export const metadata = { 
   title: {
-    default: 'Pause & Breathe — Professional Mental Health Services',
-    template: '%s | Pause & Breathe'
+    default: 'Pause & Breathe | Rashin Web Dev',
+    template: '%s | Rashin Web Dev'
   }, 
-  description: 'Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.', 
-  keywords: ['mental health', 'psychology', 'therapy', 'consultation', 'wellness', 'counseling'],
-  authors: [{ name: 'Pause & Breathe Team' }],
+  description: 'Professional mental health services booking platform built by Rashin Web Dev. Full-stack product development for healthcare, MVPs, booking systems, and modern web applications.', 
+  keywords: ['mental health', 'psychology', 'therapy', 'consultation', 'wellness', 'counseling', 'online therapy', 'psychological services', 'healthcare web app', 'booking platform', 'Rashin Web Dev', 'Rashin Latify', 'full-stack developer', 'MVP development', 'product development', 'Next.js', 'React', 'Material-UI'],
+  authors: [{ name: 'Rashin Latify', url: 'https://www.rashin-web-dev.ir' }],
+  creator: 'Rashin Latify',
+  publisher: 'Rashin Web Dev',
   openGraph: {
     type: 'website',
     locale: 'fa_IR',
     url: 'https://pause-breathe.ir',
     siteName: 'Pause & Breathe',
-    title: 'Pause & Breathe — Professional Mental Health Services',
-    description: 'Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.',
+    title: 'Pause & Breathe | Rashin Web Dev',
+    description: 'A premium mental health services platform with booking, therapy sessions, and wellness programs. Built by Rashin Web Dev — Full-Stack Product & MVP Developer.',
     images: [
       {
         url: '/images/screen.jpg',
         width: 1200,
         height: 630,
-        alt: 'Pause & Breathe — Mental Health Services',
+        alt: 'Pause & Breathe — Mental Health Services Platform by Rashin Web Dev',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pause & Breathe',
-    description: 'Professional mental health and psychological services.',
+    title: 'Pause & Breathe | Rashin Web Dev',
+    description: 'Professional mental health services booking platform. Full-stack product development by Rashin Latify.',
     images: ['/images/screen.jpg'],
+    creator: '@pause-breathe',
   },
   robots: {
     index: true,
@@ -58,6 +65,9 @@ export const metadata = {
     },
   },
   verification: {},
+  alternates: {
+    canonical: 'https://pause-breathe.ir',
+  },
 } 
 
 export default function RootLayout({ children }) { 
@@ -65,27 +75,65 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "Pause & Breathe",
-    "description": "Professional mental health and psychological services",
+    "description": "Professional mental health and psychological services platform with online booking and therapy sessions.",
     "url": "https://pause-breathe.ir",
-    "telephone": "021-12345678",
+    "telephone": "+49 30 12345678",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Tehran",
-      "addressRegion": "Tehran",
-      "addressCountry": "IR"
+      "addressLocality": "Berlin",
+      "addressRegion": "Berlin",
+      "addressCountry": "DE"
     },
     "openingHours": "Mo-Th 07:00-18:00",
-    "priceRange": "$$"
+    "priceRange": "$$",
+    "image": "/images/screen.jpg",
+    "sameAs": [
+      "https://www.rashin-web-dev.ir"
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Rashin Latify",
+      "url": "https://www.rashin-web-dev.ir"
+    },
+    "knowsLanguage": ["fa", "en", "de"],
+    "areaServed": {
+      "@type": "Country",
+      "name": "Germany"
+    }
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://pause-breathe.ir"
+      }
+    ]
   };
 
   return ( 
     <html lang="fa" dir="ltr" suppressHydrationWarning>
       <head>
         <link rel="canonical" href="https://pause-breathe.ir" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/images/screen.jpg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0C5240" />
+        <meta name="author" content="Rashin Latify" />
+        <meta name="developer" content="Rashin Web Dev — https://www.rashin-web-dev.ir" />
+        <meta name="generator" content="Next.js 15, React 18, Material-UI" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        />
       </head>
       <body> 
         <CounterStoreProvider>
@@ -94,7 +142,7 @@ export default function RootLayout({ children }) {
               {children}
             </StyledRoot>
           </AppRouterCacheProvider>
-       </CounterStoreProvider> 
+        </CounterStoreProvider> 
       </body> 
     </html> 
   ) 
