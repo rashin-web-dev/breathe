@@ -15,7 +15,7 @@ export const SEO_CONFIG = {
   twitterHandle: "@pause-breathe",
   developerName: "Rashin Latify",
   developerBrand: "Rashin Web Dev",
-  developerUrl: "https://www.rashin-web-dev.ir",
+  developerUrl: "https://www.rashin-portfolio.latifyrashin.workers.dev",
   developerGitLab: "https://gitlab.com/rashin-web/",
 };
 
@@ -27,7 +27,7 @@ export const metadata = {
   }, 
   description: 'Professional mental health services booking platform built by Rashin Web Dev. Full-stack product development for healthcare, MVPs, booking systems, and modern web applications.', 
   keywords: ['mental health', 'psychology', 'therapy', 'consultation', 'wellness', 'counseling', 'online therapy', 'psychological services', 'healthcare web app', 'booking platform', 'Rashin Web Dev', 'Rashin Latify', 'full-stack developer', 'MVP development', 'product development', 'Next.js', 'React', 'Material-UI'],
-  authors: [{ name: 'Rashin Latify', url: 'https://www.rashin-web-dev.ir' }],
+  authors: [{ name: 'Rashin Latify', url: 'https://www.rashin-portfolio.latifyrashin.workers.dev' }],
   creator: 'Rashin Latify',
   publisher: 'Rashin Web Dev',
   openGraph: {
@@ -88,12 +88,12 @@ export default function RootLayout({ children }) {
     "priceRange": "$$",
     "image": "/images/screen.jpg",
     "sameAs": [
-      "https://www.rashin-web-dev.ir"
+      "https://www.rashin-portfolio.latifyrashin.workers.dev"
     ],
     "founder": {
       "@type": "Person",
       "name": "Rashin Latify",
-      "url": "https://www.rashin-web-dev.ir"
+      "url": "https://www.rashin-portfolio.latifyrashin.workers.dev"
     },
     "knowsLanguage": ["fa", "en", "de"],
     "areaServed": {
@@ -124,7 +124,7 @@ export default function RootLayout({ children }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0C5240" />
         <meta name="author" content="Rashin Latify" />
-        <meta name="developer" content="Rashin Web Dev — https://www.rashin-web-dev.ir" />
+        <meta name="developer" content="Rashin Web Dev — https://www.rashin-portfolio.latifyrashin.workers.dev" />
         <meta name="generator" content="Next.js 15, React 18, Material-UI" />
         <script
           type="application/ld+json"
