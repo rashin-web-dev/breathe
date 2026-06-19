@@ -1,7 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
 
-  "name": "Pause & Breathe",
+  // wrangler.jsonc
+  "name": "breathe",
 
   "main": ".open-next/worker.js",
 

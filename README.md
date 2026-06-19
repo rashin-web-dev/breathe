@@ -4,7 +4,7 @@ Built by **Rashin Web Dev**
 
 Full-Stack Product & MVP Development
 
-Website: https://www.rashin-web-dev.ir
+Website: https://www.rashin-portfolio.latifyrashin.workers.dev
 
 ## Live Demo
 
@@ -492,7 +492,7 @@ Full-Stack Product & MVP Developer.
 
 I specialize in building MVPs, booking platforms, educational systems, dashboards, and modern web applications using modern engineering practices and AI-assisted development workflows.
 
-Website: https://www.rashin-web-dev.ir
+Website: https://www.rashin-portfolio.latifyrashin.workers.dev
 
 GitLab: https://gitlab.com/rashin-web/
 
