@@ -11,7 +11,7 @@ export function ChangeView({ coords }) {
 
 export default function Map({geoData, zoom}) {
 
-    const center = ["35.75578", "51.32727"];
+    const center = ["52.5200", "13.4050"];
 
     const fillBlueOptions = { fillColor: "red" };
 

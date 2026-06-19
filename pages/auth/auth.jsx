@@ -68,14 +68,14 @@ useEffect(() => {
                 className={`h-1 !bg-[${theme.palette.core.dark}] w-12 mt-2`}
               />
               <Typography className="!ParagraphLarge-S">Contact us:</Typography>
-              <Typography
-                sx={{
-                  color: theme.palette.core.dark,
-                }}
-                className={`!ParagraphLarge-S  !-mt-[0.3rem]`}
-              >
-                ۱۲۳۴۵۶۷۸ (۰۲۱)
-              </Typography>
+               <Typography
+                 sx={{
+                   color: theme.palette.core.dark,
+                 }}
+                 className={`!ParagraphLarge-S  !-mt-[0.3rem]`}
+               >
+                 +49 30 12345678
+               </Typography>
             </Box>
           </Slide>
             <Box className=" flex justify-start align-middle mt-6 gap-3">

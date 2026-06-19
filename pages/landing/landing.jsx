@@ -158,7 +158,7 @@ export default function Landing() {
                     letterSpacing: "0.05em",
                   }}
                 >
-                  © 2026 Tanafose 2 Bare
+                  © 2026 Pause & Breathe
                 </Typography>
               </Slide>
             </Box>
@@ -247,13 +247,13 @@ export default function Landing() {
                           sm: "2.75rem",
                           md: "3.25rem",
                           lg: "4rem",
-                        },
-                        fontWeight: 700,
-                        lineHeight: 1.1,
-                        letterSpacing: "-0.02em",
-                        fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                        textShadow: "0 2px 20px rgba(0,0,0,0.3)",
-                      }}
+                         },
+                         fontWeight: 700,
+                         lineHeight: 1.1,
+                         letterSpacing: "-0.02em",
+                         fontFamily: "var(--font-roboto-Bold), system-ui",
+                         textShadow: "0 2px 20px rgba(0,0,0,0.3)",
+                       }}
                     >
                       But the Journey Itself
                     </Typography>
@@ -272,11 +272,11 @@ export default function Landing() {
                       md: "1.6rem",
                       lg: "1.9rem",
                     },
-                    fontWeight: 300,
-                    fontFamily: "Dana_Medium, system-ui",
-                    lineHeight: 1.4,
-                    maxWidth: "600px",
-                  }}
+                     fontWeight: 300,
+                     fontFamily: "var(--font-roboto-SemiBold), system-ui",
+                     lineHeight: 1.4,
+                     maxWidth: "600px",
+                   }}
                 >
                   Your path to healing starts today
                 </Typography>
@@ -388,15 +388,15 @@ export default function Landing() {
                   { value: "98%", label: "Satisfaction Rate" },
                 ].map((stat, idx) => (
                   <Box key={idx} sx={{ textAlign: "center" }}>
-                    <Typography
-                      sx={{
-                        fontSize: { xs: "1.5rem", sm: "1.75rem", md: "2rem" },
-                        fontWeight: 700,
-                        color: "white",
-                        fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                        textShadow: "0 2px 8px rgba(0,0,0,0.2)",
-                      }}
-                    >
+                     <Typography
+                       sx={{
+                         fontSize: { xs: "1.5rem", sm: "1.75rem", md: "2rem" },
+                         fontWeight: 700,
+                         color: "white",
+                         fontFamily: "var(--font-roboto-Bold), system-ui",
+                         textShadow: "0 2px 8px rgba(0,0,0,0.2)",
+                       }}
+                     >
                       {stat.value}
                     </Typography>
                     <Typography

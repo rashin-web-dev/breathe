@@ -13,8 +13,9 @@ import PhoneInTalkIcon from "@mui/icons-material/PhoneInTalk";
 import MailOutlineIcon from "@mui/icons-material/MailOutline";
 import RoomIcon from "@mui/icons-material/Room";
 import AccessTimeIcon from "@mui/icons-material/AccessTime";
-import { Slide, Zoom } from "react-awesome-reveal";
+import { Slide } from "react-awesome-reveal";
 import Link from "next/link";
+import Image from "next/image";
 
 const footerLinks = {
   services: [
@@ -40,11 +41,11 @@ const footerLinks = {
 };
 
 const contactItems = [
-  { icon: <TabletMacIcon sx={{ fontSize: "1.3rem" }} />, label: "۰۲۱-۱۲۳۴۵۶۷۸", href: "tel:02112345678" },
-  { icon: <PhoneInTalkIcon sx={{ fontSize: "1.1rem" }} />, label: "۰۹۱۲۳۴۵۶۷۸۹", href: "tel:09123456789" },
-  { icon: <MailOutlineIcon sx={{ fontSize: "1.3rem" }} />, label: "info@tanafose.ir", href: "mailto:info@tanafose.ir" },
-  { icon: <RoomIcon sx={{ fontSize: "1.8rem" }} />, label: "Tehran, Saadat Abad, Kash Square", href: "#" },
-  { icon: <AccessTimeIcon sx={{ fontSize: "1.3rem" }} />, label: "Sat-Thu 7AM-6PM", href: "#" },
+    { icon: <TabletMacIcon sx={{ fontSize: "1.3rem" }} />, label: "+49 30 12345678", href: "tel:+493012345678" },
+    { icon: <PhoneInTalkIcon sx={{ fontSize: "1.1rem" }} />, label: "+49 171 23456789", href: "tel:+4917123456789" },
+    { icon: <MailOutlineIcon sx={{ fontSize: "1.3rem" }} />, label: "info@breathe.de", href: "mailto:info@breathe.de" },
+    { icon: <RoomIcon sx={{ fontSize: "1.8rem" }} />, label: "Berlin, Mitte, Friedrichstraße 123", href: "#" },
+    { icon: <AccessTimeIcon sx={{ fontSize: "1.3rem" }} />, label: "Mon-Thu 8AM-6PM", href: "#" },
 ];
 
 export default function Footer() {
@@ -93,32 +94,39 @@ export default function Footer() {
               <Box sx={{ mb: 3 }}>
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 2 }}>
                   <Box
-                    sx={{
-                      width: 40,
-                      height: 40,
-                      borderRadius: "12px",
-                      background: "linear-gradient(135deg, #55A630, #0C5240)",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: "white",
-                      fontWeight: 700,
-                      fontSize: "1.2rem",
-                    }}
-                  >
-                    T
-                  </Box>
-                  <Box>
-                    <Typography
-                      sx={{
-                        fontFamily: "Dana_Bold, IRANYekanX-Bold, system-ui",
-                        fontSize: "1.2rem",
-                        fontWeight: 700,
-                        color: "white",
-                        lineHeight: 1.1,
-                      }}
-                    >
-                      Tanafose
+                                     sx={{
+                                       width: 38,
+                                       height: 38,
+                                       // borderRadius: "12px",
+                                       // background: "linear-gradient(135deg, #0C5240, #55A630)",
+                                       display: "flex",
+                                       alignItems: "center",
+                                       // justifyContent: "center",
+                                       // color: "white",
+                                       // fontWeight: 700,
+                                       // fontSize: "1.2rem",
+                                       // boxShadow: "0 4px 12px rgba(85,166,48,0.3)",
+                                     }}
+                                   >
+                                   <Image
+                                     src="/images/logo.png"
+                                     alt='logo'
+                                     width={48}
+                                     height={48}
+                                     style={{ objectFit: "contain" }}
+                                   />
+                                   </Box>
+                   <Box>
+                     <Typography
+                       sx={{
+                         fontFamily: "var(--font-roboto-Bold), system-ui",
+                         fontSize: "1.2rem",
+                         fontWeight: 700,
+                         color: "white",
+                         lineHeight: 1.1,
+                       }}
+                     >
+                      Pause
                     </Typography>
                     <Typography
                       sx={{
@@ -127,7 +135,7 @@ export default function Footer() {
                         fontWeight: 400,
                       }}
                     >
-                      2 Bare
+                      & Breathe
                     </Typography>
                   </Box>
                 </Box>
@@ -313,15 +321,15 @@ export default function Footer() {
           {/* Newsletter column */}
           <Slide direction="up" delay={0.4}>
             <Box>
-              <Typography
-                sx={{
-                  fontFamily: "Dana_SemiBold, IRANYekanX-SemiBold, system-ui",
-                  fontSize: "0.95rem",
-                  fontWeight: 600,
-                  color: "white",
-                  mb: 2,
-                }}
-              >
+               <Typography
+                 sx={{
+                   fontFamily: "var(--font-roboto-SemiBold), system-ui",
+                   fontSize: "0.95rem",
+                   fontWeight: 600,
+                   color: "white",
+                   mb: 3,
+                 }}
+               >
                 Stay Connected
               </Typography>
               <Typography
@@ -390,14 +398,24 @@ export default function Footer() {
             gap: 2,
           }}
         >
-          <Typography
-            sx={{
-              fontSize: "0.8rem",
-              color: "rgba(255,255,255,0.35)",
-            }}
-          >
-            © 2026 Tanafose 2 Bare. All rights reserved.
-          </Typography>
+          <Box sx={{ display: "flex", flexDirection: "column", gap: 0.5 }}>
+            <Typography
+              sx={{
+                fontSize: "0.8rem",
+                color: "rgba(255,255,255,0.35)",
+              }}
+            >
+              © 2026 Pause & Breathe. All rights reserved.
+            </Typography>
+            <Typography
+              sx={{
+                fontSize: "0.75rem",
+                color: "rgba(255,255,255,0.2)",
+              }}
+            >
+              Crafted by <Box component="span" sx={{ color: "#55A630", fontWeight: 500 }}>Rashin Web Dev</Box> — Full-Stack Product & MVP Development
+            </Typography>
+          </Box>
           <Box sx={{ display: "flex", gap: 3 }}>
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item, idx) => (
               <Link
