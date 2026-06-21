@@ -53,7 +53,8 @@ export default function Footer() {
     <Box
       component="footer"
       sx={{
-        background: "linear-gradient(180deg, #0a0a0a 0%, #171717 50%, #0a0a0a 100%)",
+        background:
+          "linear-gradient(180deg, #0a0a0a 0%, #171717 50%, #0a0a0a 100%)",
         color: "rgba(255,255,255,0.7)",
         pt: { xs: 8, md: 10 },
         pb: 4,
@@ -69,7 +70,8 @@ export default function Footer() {
           left: 0,
           right: 0,
           height: "2px",
-          background: "linear-gradient(90deg, transparent, rgba(85,166,48,0.5) 20%, rgba(85,166,48,0.8) 50%, rgba(85,166,48,0.5) 80%, transparent)",
+          background:
+            "linear-gradient(90deg, transparent, rgba(85,166,48,0.5) 20%, rgba(85,166,48,0.8) 50%, rgba(85,166,48,0.5) 80%, transparent)",
         }}
       />
 
@@ -92,40 +94,42 @@ export default function Footer() {
           <Box sx={{ gridColumn: { xs: "1", lg: "span 1" } }}>
             <Slide direction="up">
               <Box sx={{ mb: 3 }}>
-                <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 2 }}>
+                <Box
+                  sx={{ display: "flex", alignItems: "center", gap: 1, mb: 2 }}
+                >
                   <Box
-                                     sx={{
-                                       width: 38,
-                                       height: 38,
-                                       // borderRadius: "12px",
-                                       // background: "linear-gradient(135deg, #0C5240, #55A630)",
-                                       display: "flex",
-                                       alignItems: "center",
-                                       // justifyContent: "center",
-                                       // color: "white",
-                                       // fontWeight: 700,
-                                       // fontSize: "1.2rem",
-                                       // boxShadow: "0 4px 12px rgba(85,166,48,0.3)",
-                                     }}
-                                   >
-                                   <Image
-                                     src="/images/logo.png"
-                                     alt='logo'
-                                     width={48}
-                                     height={48}
-                                     style={{ objectFit: "contain" }}
-                                   />
-                                   </Box>
-                   <Box>
-                     <Typography
-                       sx={{
-                         fontFamily: "var(--font-roboto-Bold), system-ui",
-                         fontSize: "1.2rem",
-                         fontWeight: 700,
-                         color: "white",
-                         lineHeight: 1.1,
-                       }}
-                     >
+                    sx={{
+                      width: 38,
+                      height: 38,
+                      // borderRadius: "12px",
+                      // background: "linear-gradient(135deg, #0C5240, #55A630)",
+                      display: "flex",
+                      alignItems: "center",
+                      // justifyContent: "center",
+                      // color: "white",
+                      // fontWeight: 700,
+                      // fontSize: "1.2rem",
+                      // boxShadow: "0 4px 12px rgba(85,166,48,0.3)",
+                    }}
+                  >
+                    <Image
+                      src="/images/logo.png"
+                      alt="logo"
+                      width={48}
+                      height={48}
+                      style={{ objectFit: "contain" }}
+                    />
+                  </Box>
+                  <Box>
+                    <Typography
+                      sx={{
+                        fontFamily: "var(--font-roboto-Bold), system-ui",
+                        fontSize: "1.2rem",
+                        fontWeight: 700,
+                        color: "white",
+                        lineHeight: 1.1,
+                      }}
+                    >
                       Pause
                     </Typography>
                     <Typography
@@ -148,8 +152,8 @@ export default function Footer() {
                     maxWidth: "250px",
                   }}
                 >
-                  Professional mental health and psychological services in Tehran.
-                  Your wellness journey starts here.
+                  Professional mental health and psychological services in
+                  Tehran. Your wellness journey starts here.
                 </Typography>
               </Box>
             </Slide>
@@ -321,15 +325,15 @@ export default function Footer() {
           {/* Newsletter column */}
           <Slide direction="up" delay={0.4}>
             <Box>
-               <Typography
-                 sx={{
-                   fontFamily: "var(--font-roboto-SemiBold), system-ui",
-                   fontSize: "0.95rem",
-                   fontWeight: 600,
-                   color: "white",
-                   mb: 3,
-                 }}
-               >
+              <Typography
+                sx={{
+                  fontFamily: "var(--font-roboto-SemiBold), system-ui",
+                  fontSize: "0.95rem",
+                  fontWeight: 600,
+                  color: "white",
+                  mb: 3,
+                }}
+              >
                 Stay Connected
               </Typography>
               <Typography
@@ -380,9 +384,7 @@ export default function Footer() {
               <Box sx={{ color: "rgba(85,166,48,0.7)", display: "flex" }}>
                 {item.icon}
               </Box>
-              <Typography sx={{ fontSize: "0.85rem" }}>
-                {item.label}
-              </Typography>
+              <Typography sx={{ fontSize: "0.85rem" }}>{item.label}</Typography>
             </Box>
           ))}
         </Box>
@@ -413,30 +415,40 @@ export default function Footer() {
                 color: "rgba(255,255,255,0.2)",
               }}
             >
-              Crafted by <Box component="span" sx={{ color: "#55A630", fontWeight: 500 }}>Rashin Web Dev</Box> — Full-Stack Product & MVP Development
+              Crafted by{" "}
+              <Link
+                key="rashin-web-dev"
+                href="http://rashin-web-dev.ir/"
+                style={{ color: "#55A630", fontWeight: 500, textDecoration: "none" }}
+              >
+                Rashin Web Dev
+              </Link>{" "}
+              — Full-Stack Product & MVP Development
             </Typography>
           </Box>
           <Box sx={{ display: "flex", gap: 3 }}>
-            {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item, idx) => (
-              <Link
-                key={idx}
-                href="#"
-                style={{ textDecoration: "none", color: "inherit" }}
-              >
-                <Typography
-                  sx={{
-                    fontSize: "0.8rem",
-                    color: "rgba(255,255,255,0.35)",
-                    transition: "color 0.2s ease",
-                    "&:hover": {
-                      color: "rgba(255,255,255,0.6)",
-                    },
-                  }}
+            {["Privacy Policy", "Terms of Service", "Cookie Policy"].map(
+              (item, idx) => (
+                <Link
+                  key={idx}
+                  href="#"
+                  style={{ textDecoration: "none", color: "inherit" }}
                 >
-                  {item}
-                </Typography>
-              </Link>
-            ))}
+                  <Typography
+                    sx={{
+                      fontSize: "0.8rem",
+                      color: "rgba(255,255,255,0.35)",
+                      transition: "color 0.2s ease",
+                      "&:hover": {
+                        color: "rgba(255,255,255,0.6)",
+                      },
+                    }}
+                  >
+                    {item}
+                  </Typography>
+                </Link>
+              ),
+            )}
           </Box>
         </Box>
       </Container>

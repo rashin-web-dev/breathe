@@ -1,13 +1,7 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-
-  // wrangler.jsonc
-  "name": "breathe",
-
+  "name": "pause-breathe",
   "main": ".open-next/worker.js",
-
   "compatibility_flags": ["nodejs_compat"],
-
   "assets": {
     "directory": ".open-next/assets"
   }
