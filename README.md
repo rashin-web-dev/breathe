@@ -4,24 +4,24 @@ Built by **Rashin Web Dev**
 
 Full-Stack Product & MVP Development
 
-Website: https://www.rashin-portfolio.latifyrashin.workers.dev
+Website: http://rashin-web-dev.ir
 
 ## Live Demo
 
-**Production Website:** https://pause-breathe.ir
+**Production Website:** http://pause-breathe.ir
 
 ## Repository
 
-**GitLab:** https://gitlab.com/rashin-web/
+**GitLab:** http://gitlab.com/rashin-web/
 
 ## Badges
 
-![Production Ready](https://img.shields.io/badge/Production-Ready-success)
-![Case Study](https://img.shields.io/badge/Case_Study-Product_Development-blue)
-![Product Development](https://img.shields.io/badge/Product-Development-green)
-![Responsive Design](https://img.shields.io/badge/Responsive-Design-purple)
-![Modern Architecture](https://img.shields.io/badge/Architecture-Modern-orange)
-![AI-Assisted Workflow](https://img.shields.io/badge/AI_Assisted-Workflow-yellow)
+![Production Ready](http://img.shields.io/badge/Production-Ready-success)
+![Case Study](http://img.shields.io/badge/Case_Study-Product_Development-blue)
+![Product Development](http://img.shields.io/badge/Product-Development-green)
+![Responsive Design](http://img.shields.io/badge/Responsive-Design-purple)
+![Modern Architecture](http://img.shields.io/badge/Architecture-Modern-orange)
+![AI-Assisted Workflow](http://img.shields.io/badge/AI_Assisted-Workflow-yellow)
 
 ---
 
@@ -338,7 +338,7 @@ This project demonstrates production-grade frontend engineering with measurable 
 
 ```bash
 # Clone the repository
-git clone https://gitlab.com/rashin-web/pause-breathe.git
+git clone http://gitlab.com/rashin-web/pause-breathe.git
 cd pause-breathe
 
 # Install dependencies
@@ -355,7 +355,7 @@ Create a `.env.local` file in the root directory:
 
 ```env
 # Site Configuration
-NEXT_PUBLIC_SITE_URL=https://pause-breathe.ir
+NEXT_PUBLIC_SITE_URL=http://pause-breathe.ir
 NEXT_PUBLIC_SITE_NAME="Pause & Breathe"
 
 # Contact (update with real values)
@@ -492,9 +492,9 @@ Full-Stack Product & MVP Developer.
 
 I specialize in building MVPs, booking platforms, educational systems, dashboards, and modern web applications using modern engineering practices and AI-assisted development workflows.
 
-Website: https://www.rashin-portfolio.latifyrashin.workers.dev
+Website: http://rashin-web-dev.ir
 
-GitLab: https://gitlab.com/rashin-web/
+GitLab: http://gitlab.com/rashin-web/
 
 ---
 
