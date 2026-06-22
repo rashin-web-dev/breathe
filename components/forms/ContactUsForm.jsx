@@ -30,7 +30,7 @@ export default function ContactUsForm() {
       <form dir="ltr" onSubmit={handleSubmit}>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ root: { sx: { borderRadius: "2rem" } } }}
             style={{
               borderRadius: "2rem",
             }}
@@ -45,7 +45,7 @@ export default function ContactUsForm() {
         </div>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ root: { sx: { borderRadius: "2rem" } } }}
             style={{
               borderRadius: "2rem",
             }}
@@ -61,7 +61,7 @@ export default function ContactUsForm() {
 
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ root: { sx: { borderRadius: "2rem" } } }}
             autoComplete="new-password"
             label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
             variant="outlined"
@@ -73,7 +73,7 @@ export default function ContactUsForm() {
         </div>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ root: { sx: { borderRadius: "2rem" } } }}
             autoComplete="new-password"
             label={<a className={`LabelSmall-S mr-2   `}>Subject</a>}
             variant="outlined"
@@ -85,7 +85,7 @@ export default function ContactUsForm() {
         </div>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ root: { sx: { borderRadius: "2rem" } } }}
             multiline
             autoComplete="new-password"
             label={<a className={`LabelSmall-S mr-2   `}>Message Text</a>}

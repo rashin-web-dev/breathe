@@ -2,7 +2,7 @@
 // import { Inter } from 'next/font/google' 
 import './globals.css' 
 import {CounterStoreProvider} from "../lib/providers/counter-store-provider";
-import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
+import { AppRouterCacheProvider } from '@mui/material-nextjs/v16-appRouter';
 import "@/styles/fonts.css";
 import { StyledRoot } from './StyledRoot';
 
@@ -115,8 +115,13 @@ export default function RootLayout({ children }) {
     ]
   };
 
-  return ( 
-    <html lang="fa" dir="ltr" suppressHydrationWarning>
+  return (
+    <html
+      data-scroll-behavior="smooth"
+      lang="fa"
+      dir="ltr"
+      suppressHydrationWarning
+    >
       <head>
         <link rel="canonical" href="https://pause-breathe.ir" />
         <link rel="icon" href="/favicon.ico" />
@@ -124,7 +129,10 @@ export default function RootLayout({ children }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0C5240" />
         <meta name="author" content="Rashin Latify" />
-        <meta name="developer" content="Rashin Web Dev — https://rashin-web-dev.ir" />
+        <meta
+          name="developer"
+          content="Rashin Web Dev — https://rashin-web-dev.ir"
+        />
         <meta name="generator" content="Next.js 15, React 18, Material-UI" />
         <script
           type="application/ld+json"
@@ -135,15 +143,13 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
       </head>
-      <body> 
+      <body>
         <CounterStoreProvider>
-           <AppRouterCacheProvider options={{ key: 'css' }}>
-            <StyledRoot>
-              {children}
-            </StyledRoot>
+          <AppRouterCacheProvider options={{ key: "css" }}>
+            <StyledRoot>{children}</StyledRoot>
           </AppRouterCacheProvider>
-        </CounterStoreProvider> 
-      </body> 
-    </html> 
-  ) 
+        </CounterStoreProvider>
+      </body>
+    </html>
+  ); 
 }

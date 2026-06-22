@@ -228,11 +228,11 @@ const theme = createTheme({
           '-webkit-font-smoothing': 'antialiased',
           '-moz-osx-font-smoothing': 'grayscale',
         },
-        '::selection': {
-          backgroundColor: 'rgba(85,166,48,0.3)',
-          color: '#0C5240',
-        },
-        '::moz-selection': {
+'::selection': {
+           backgroundColor: 'rgba(85,166,48,0.3)',
+           color: '#0C5240',
+         },
+         '::-moz-selection': {
           backgroundColor: 'rgba(85,166,48,0.3)',
           color: '#0C5240',
         },

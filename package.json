@@ -43,10 +43,11 @@
   "dependencies": {
     "@emotion/react": "^11.13.3",
     "@emotion/styled": "^11.13.0",
-    "@mui/icons-material": "^6.1.7",
-    "@mui/material": "^6.1.7",
-    "@mui/material-nextjs": "^6.1.7",
-    "@mui/x-date-pickers": "^7.0.0",
+    "stylis": "^4.2.0",
+    "@mui/icons-material": "^9.1.1",
+    "@mui/material": "^9.1.1",
+    "@mui/material-nextjs": "^9.1.1",
+    "@mui/x-date-pickers": "^9.6.0",
     "@svgr/webpack": "^8.1.0",
     "axios": "^1.7.7",
     "file-loader": "^6.2.0",
@@ -78,6 +79,7 @@
   "devDependencies": {
     "@babel/plugin-transform-private-methods": "^7.24.7",
     "@babel/plugin-transform-private-property-in-object": "^7.24.6",
+    "@babel/plugin-transform-class-static-block": "^7.24.6",
     "@opennextjs/cloudflare": "^1.19.11",
     "autoprefixer": "^10.0.1",
     "babel-plugin-import": "^1.13.8",

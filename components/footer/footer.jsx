@@ -10,7 +10,7 @@ import TelegramIcon from "@mui/icons-material/Telegram";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
 import TabletMacIcon from "@mui/icons-material/TabletMac";
 import PhoneInTalkIcon from "@mui/icons-material/PhoneInTalk";
-import MailOutlineIcon from "@mui/icons-material/MailOutline";
+import MailOutlinedIcon from "@mui/icons-material/MailOutlined";
 import RoomIcon from "@mui/icons-material/Room";
 import AccessTimeIcon from "@mui/icons-material/AccessTime";
 import { Slide } from "react-awesome-reveal";
@@ -43,7 +43,7 @@ const footerLinks = {
 const contactItems = [
     { icon: <TabletMacIcon sx={{ fontSize: "1.3rem" }} />, label: "+49 30 12345678", href: "tel:+493012345678" },
     { icon: <PhoneInTalkIcon sx={{ fontSize: "1.1rem" }} />, label: "+49 171 23456789", href: "tel:+4917123456789" },
-    { icon: <MailOutlineIcon sx={{ fontSize: "1.3rem" }} />, label: "info@breathe.de", href: "mailto:info@breathe.de" },
+    { icon: <MailOutlinedIcon sx={{ fontSize: "1.3rem" }} />, label: "info@breathe.de", href: "mailto:info@breathe.de" },
     { icon: <RoomIcon sx={{ fontSize: "1.8rem" }} />, label: "Berlin, Mitte, Friedrichstraße 123", href: "#" },
     { icon: <AccessTimeIcon sx={{ fontSize: "1.3rem" }} />, label: "Mon-Thu 8AM-6PM", href: "#" },
 ];

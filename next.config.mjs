@@ -18,12 +18,11 @@ const nextConfig = {
     return config;
   },
 
-  swcMinify: true,
-  productionBrowserSourceMaps: false,
   devIndicators: {
     buildActivity: false,
   },
   experimental: {},
+  turbopack: {},
   reactStrictMode: false,
 };
 

@@ -6,7 +6,7 @@ import { useRouter, usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import theme from "@/ui/Theme/theme";
 import { Token } from "@/utils/helperFunctions";
-import { Close, Info, Phone, Mail, MapPin, Clock } from "@mui/icons-material";
+import { Close } from "@mui/icons-material";
 import {
   AppBar,
   Box,

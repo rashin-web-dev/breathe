@@ -3,29 +3,13 @@
         "next/babel"
     ],
     "env": {
-    "development" : {
-      "compact": false
-    }
-  },
+      "development" : {
+        "compact": false
+      }
+    },
     "plugins": [
-         ["@babel/plugin-transform-private-methods"],
-        [
-            "babel-plugin-import",
-            {
-                "libraryName": "@mui/material",
-                "libraryDirectory": "",
-                "camel2DashComponentName": false
-            },
-            "core"
-        ],
-        [
-            "babel-plugin-import",
-            {
-                "libraryName": "@mui/icons-material",
-                "libraryDirectory": "",
-                "camel2DashComponentName": false
-            },
-            "icons"
-        ]
+        ["@babel/plugin-transform-private-methods"],
+        ["@babel/plugin-transform-private-property-in-object"],
+        ["@babel/plugin-transform-class-static-block"]
     ]
 }

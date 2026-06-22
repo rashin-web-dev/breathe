@@ -34,10 +34,10 @@ body {
   color: #0C5240;
 }
 
-::moz-selection {
+/* ::moz-selection {
   background: rgba(85, 166, 48, 0.3);
   color: #0C5240;
-}
+} */
 
 ::placeholder {
   color: #a3a3a3;
@@ -67,10 +67,10 @@ body {
   color: #0C5240;
 }
 
-::moz-selection {
+/* ::moz-selection {
   background: rgba(85, 166, 48, 0.3);
   color: #0C5240;
-}
+} */
 
 /* ===== SECTION DIVIDERS ===== */
 .section-divider-top {

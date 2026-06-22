@@ -87,7 +87,7 @@ function MailNews() {
             },
           },
         }}
-        InputProps={{
+        slotProps={{
           startAdornment: (
             <InputAdornment position="start" sx={{ ml: 0, mr: 1 }}>
               <EmailIcon sx={{ color: "rgba(255,255,255,0.6)", fontSize: "1.1rem" }} />
