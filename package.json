@@ -53,7 +53,7 @@
     "jalali-moment": "^3.3.11",
     "leaflet": "^1.9.4",
     "motion": "^11.11.17",
-    "next": "15.5.18",
+    "next": "14.2.5",
     "next-themes": "^0.4.3",
     "qs": "^6.13.1",
     "react": "18.2.0",
@@ -76,7 +76,7 @@
   "devDependencies": {
     "@babel/plugin-transform-private-methods": "^7.24.7",
     "@babel/plugin-transform-private-property-in-object": "^7.24.6",
-    "@opennextjs/cloudflare": "1.18.0",
+    "@opennextjs/cloudflare": "1.17.0",
     "autoprefixer": "^10.0.1",
     "babel-plugin-import": "^1.13.8",
     "eslint": "^8.57.0",
