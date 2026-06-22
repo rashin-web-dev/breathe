@@ -160,7 +160,7 @@ const UserInformation = () => {
                 // onInput={(e) => {
                 //   onlyLettersInput(e);
                 // }}
-                InputProps={{
+                slotProps={{
                   className: "text-t-primary LabelStandard-S ",
                 }}
                 name="firstName"
@@ -176,7 +176,7 @@ const UserInformation = () => {
                 label="Name"
               />
               <RHFTextField
-                InputProps={{
+                slotProps={{
                   className: "text-t-primary LabelStandard-S ",
                 }}
                 name="lastName"
@@ -260,7 +260,7 @@ const UserInformation = () => {
                                     fullWidth
                                     // disabled={true}
                                     // #666666
-                                    InputProps={{
+                                    slotProps={{
                                       className: `{ LabelStandard-S p-0 w-full ${
                                         approveState === "pending" ||
                                         (approveState === "approved" &&
@@ -333,7 +333,7 @@ const UserInformation = () => {
                                     fullWidth
                                     // disabled={true}
                                     // #666666
-                                    InputProps={{
+                                    slotProps={{
                                       className: `{ LabelStandard-S p-0 w-full ${
                                         approveState === "pending" ||
                                         (approveState === "approved" &&
@@ -366,7 +366,7 @@ const UserInformation = () => {
                 // onInput={(e) => {
                 //   onlyLettersInput(e);
                 // }}
-                InputProps={{
+                slotProps={{
                   className: "text-t-primary  LabelStandard-S ",
                 }}
                 name="email"

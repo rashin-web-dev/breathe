@@ -87,7 +87,7 @@ export default function ChangePassword() {
             >
               <div dir="ltr" className=" flex flex-col">
                 <TextField
-                  InputProps={{
+                  slotProps={{
                     sx: { borderRadius: "2rem" },
                     endAdornment: (
                       <InputAdornment position="end">
@@ -129,7 +129,7 @@ export default function ChangePassword() {
               </div>
               <div dir="ltr" className=" flex flex-col">
                 <TextField
-                  InputProps={{
+                  slotProps={{
                     sx: { borderRadius: "2rem" },
                     endAdornment: (
                       <InputAdornment position="end">
@@ -171,7 +171,7 @@ export default function ChangePassword() {
               </div>
               <div dir="ltr" className=" flex flex-col">
                 <TextField
-                  InputProps={{
+                  slotProps={{
                     sx: { borderRadius: "2rem" },
                     endAdornment: (
                       <InputAdornment position="end">

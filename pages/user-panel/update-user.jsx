@@ -89,7 +89,7 @@ export default function UpdateUser() {
               >
                 <div dir="ltr" className=" flex flex-col">
                   <TextField
-                    InputProps={{ sx: { borderRadius: "2rem" } }}
+                    slotProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
                     label={
                       <a className={`LabelSmall-S mr-2 my-auto   `}>First Name</a>
@@ -110,7 +110,7 @@ export default function UpdateUser() {
                 </div>
                 <div dir="ltr" className=" flex flex-col">
                   <TextField
-                    InputProps={{ sx: { borderRadius: "2rem" } }}
+                    slotProps={{ sx: { borderRadius: "2rem" } }}
                     className="!LabelSmall-S"
                     autoComplete="new-password"
                     label={
@@ -133,7 +133,7 @@ export default function UpdateUser() {
 
                 <div dir="ltr" className=" flex flex-col">
                   <TextField
-                    InputProps={{ sx: { borderRadius: "2rem" } }}
+                    slotProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
                     label={<a className={`LabelSmall-S mr-2   `}>Mobile</a>}
                     variant="outlined"
@@ -152,7 +152,7 @@ export default function UpdateUser() {
                 </div>
                 <div dir="ltr" className=" flex flex-col">
                   <TextField
-                    InputProps={{ sx: { borderRadius: "2rem" } }}
+                    slotProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
                     label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
                     variant="outlined"
@@ -171,7 +171,7 @@ export default function UpdateUser() {
                 </div>
                 <div dir="ltr" className=" flex flex-col min-w-[22rem]">
                   <TextField
-                    InputProps={{ sx: { borderRadius: "2rem" } }}
+                    slotProps={{ sx: { borderRadius: "2rem" } }}
                     autoComplete="new-password"
                     label={<a className={`LabelSmall-S mr-2   `}>Address</a>}
                     variant="outlined"

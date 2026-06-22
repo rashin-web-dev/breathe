@@ -57,7 +57,7 @@ export default function LoginForm() {
       <form dir="ltr" onSubmit={handleSubmit}>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ sx: { borderRadius: "2rem" } }}
             autoComplete="new-password"
             label={<a className={`LabelSmall-S mr-2   `}>Mobile Number</a>}
             variant="outlined"

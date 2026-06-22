@@ -62,7 +62,7 @@ export default function LoginForm() {
       <form dir="ltr" onSubmit={handleSubmit}>
         <div dir="ltr">
           <TextField
-            InputProps={{ sx: { borderRadius: "2rem" } }}
+            slotProps={{ input: { sx: { borderRadius: "2rem" } } }}
             autoComplete="new-password"
             label={<a className={`LabelSmall-S mr-2   `}>Mobile Number</a>}
             variant="outlined"
@@ -78,27 +78,29 @@ export default function LoginForm() {
           </span>
         )}
         <div dir="ltr">
-          <TextField
-            InputProps={{
-              sx: { borderRadius: "2rem" },
-              endAdornment: (
-                <InputAdornment position="end">
-                  <IconButton
-                    className=" !ml-2"
-                    aria-label="toggle password visibility"
-                    onClick={handleClickShowPassword}
-                    onMouseDown={handleClickShowPassword}
-                    edge="end"
-                  >
-                    {showPassword ? (
-                      <Visibility fontSize="small" />
-                    ) : (
-                      <VisibilityOff fontSize="small" />
-                    )}
-                  </IconButton>
-                </InputAdornment>
-              ),
-            }}
+<TextField
+             slotProps={{
+               input: {
+                 sx: { borderRadius: "2rem" },
+                 endAdornment: (
+                   <InputAdornment position="end">
+                     <IconButton
+                       className=" !ml-2"
+                       aria-label="toggle password visibility"
+                       onClick={handleClickShowPassword}
+                       onMouseDown={handleClickShowPassword}
+                       edge="end"
+                     >
+                       {showPassword ? (
+                         <Visibility fontSize="small" />
+                       ) : (
+                         <VisibilityOff fontSize="small" />
+                       )}
+                     </IconButton>
+                   </InputAdornment>
+                 ),
+               },
+             }}
             type={showPassword ? "text" : "password"}
             className="!ParagraphSmall-R  !rounded-[2rem]"
             autoComplete="new-password"

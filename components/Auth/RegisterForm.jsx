@@ -101,7 +101,7 @@ export default function RegisterForm() {
           <>
             <div dir="ltr">
               <TextField
-                InputProps={{ sx: { borderRadius: "2rem" } }}
+                slotProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
                 label={<a className={`LabelSmall-S mr-2   `}>Name</a>}
                 variant="outlined"
@@ -123,7 +123,7 @@ export default function RegisterForm() {
             </div>
             <div dir="ltr">
               <TextField
-                InputProps={{ sx: { borderRadius: "2rem" } }}
+                slotProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
                 label={<a className={`LabelSmall-S mr-2   `}>Last Name</a>}
                 variant="outlined"
@@ -147,7 +147,7 @@ export default function RegisterForm() {
          ( loginStep === 2)) && (
             <div dir="ltr">
               <TextField
-                InputProps={{ sx: { borderRadius: "2rem" } }}
+                slotProps={{ sx: { borderRadius: "2rem" } }}
                 autoComplete="new-password"
                 label={<a className={`LabelSmall-S mr-2   `}>Mobile Number</a>}
                 variant="outlined"
@@ -168,7 +168,7 @@ export default function RegisterForm() {
         {loginStep === 1 && (
           <div dir="ltr">
             <TextField
-              InputProps={{ sx: { borderRadius: "2rem" } }}
+              slotProps={{ sx: { borderRadius: "2rem" } }}
               autoComplete="new-password"
               label={<a className={`LabelSmall-S mr-2   `}>Email</a>}
               variant="outlined"
@@ -191,7 +191,7 @@ export default function RegisterForm() {
          ( loginStep === 2)) && (
             <div dir="ltr">
               <TextField
-                InputProps={{
+                slotProps={{
                   sx: { borderRadius: "2rem" },
                   endAdornment: (
                     <InputAdornment position="end">
@@ -234,7 +234,7 @@ export default function RegisterForm() {
         {loginStep === 1 && (
           <div dir="ltr">
             <TextField
-              InputProps={{
+              slotProps={{
                 sx: { borderRadius: "2rem" },
                 endAdornment: (
                   <InputAdornment position="end">
