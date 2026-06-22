@@ -18,6 +18,9 @@ const nextConfig = {
     return config;
   },
 
+  images: {
+    unoptimized: true,
+  },
   devIndicators: {
     buildActivity: false,
   },

@@ -124,7 +124,7 @@ function TestimonialCard({ testimonial, index }) {
             height: 48,
             border: "2px solid rgba(85,166,48,0.2)",
           }}
-          imgProps={{
+          imgprops={{
             style: {
               objectFit: "cover",
             },

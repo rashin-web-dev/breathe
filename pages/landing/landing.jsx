@@ -464,6 +464,7 @@ export default function Landing() {
                 src="/images/screen.jpg"
                 alt="Mental health consultation"
                 fill
+                sizes="100vw"
                 priority
                 style={{
                   objectFit: "cover",

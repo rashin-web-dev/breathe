@@ -87,8 +87,8 @@ function FeatureCard({ feature, index }) {
           <Image
             src={feature.icon}
             alt={feature.title}
-            width={48}
-            height={48}
+            width={80}
+            height={80}
             style={{ objectFit: "contain" }}
           />
           {/* Glow effect */}

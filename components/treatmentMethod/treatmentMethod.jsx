@@ -69,8 +69,8 @@ function TreatmentMethod() {
             <Image
               className="w-14 h-14 mb-2"
               src="/images/icons/discussion.png"
-              width="135"
-              height="131"
+                width="64"
+                height="64"
               alt="service"
             />
             <Typography

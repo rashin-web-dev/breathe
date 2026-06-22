@@ -83,6 +83,7 @@ function TabPanel({ children, value, index, ...other }) {
                 src={treatments[index]?.image || "/images/psychologist.jpg"}
                 alt={treatments[index]?.title || "treatment"}
                 fill
+                sizes="(max-width: 768px) 100vw, 280px"
                 style={{ objectFit: "cover" }}
               />
               {/* Gradient overlay */}

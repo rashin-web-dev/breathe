@@ -5,10 +5,10 @@
   "description": "Professional mental health services booking platform. Built by Rashin Web Dev — Full-Stack Product & MVP Development.",
   "author": {
     "name": "Rashin Latify",
-    "url": "http://rashin-web-dev.ir",
+    "url": "https://www.rashin-web-dev.ir/",
     "email": "resale.latify@gmail.com"
   },
-  "homepage": "https://pause-breathe.ir",
+  "homepage": "https://breathe.latifyrashin.workers.dev/",
   "repository": {
     "type": "git",
     "url": "https://gitlab.com/rashin-web/breathe"

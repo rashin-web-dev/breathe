@@ -4,11 +4,11 @@ Built by **Rashin Web Dev**
 
 Full-Stack Product & MVP Development
 
-Website: http://rashin-web-dev.ir
+Website: https://www.rashin-web-dev.ir/
 
 ## Live Demo
 
-**Production Website:** http://pause-breathe.ir
+**Production Website:** https://breathe.latifyrashin.workers.dev
 
 ## Repository
 
@@ -338,8 +338,8 @@ This project demonstrates production-grade frontend engineering with measurable 
 
 ```bash
 # Clone the repository
-git clone http://gitlab.com/rashin-web/pause-breathe.git
-cd pause-breathe
+git clone https://gitlab.com/rashin-web/breathe.git
+cd breathe
 
 # Install dependencies
 npm install
@@ -355,16 +355,9 @@ Create a `.env.local` file in the root directory:
 
 ```env
 # Site Configuration
-NEXT_PUBLIC_SITE_URL=http://pause-breathe.ir
+NEXT_PUBLIC_SITE_URL=https://breathe.latifyrashin.workers.dev
 NEXT_PUBLIC_SITE_NAME="Pause & Breathe"
 
-# Contact (update with real values)
-NEXT_PUBLIC_CONTACT_PHONE="+49 30 12345678"
-NEXT_PUBLIC_CONTACT_EMAIL="info@breathe.de"
-
-# Map Integration (if using Leaflet)
-NEXT_PUBLIC_MAP_CENTER="52.5200,13.4050"
-NEXT_PUBLIC_MAP_ZOOM="13"
 ```
 
 ### Development Server
@@ -492,7 +485,7 @@ Full-Stack Product & MVP Developer.
 
 I specialize in building MVPs, booking platforms, educational systems, dashboards, and modern web applications using modern engineering practices and AI-assisted development workflows.
 
-Website: http://rashin-web-dev.ir
+Website: https://www.rashin-web-dev.ir/
 
 GitLab: http://gitlab.com/rashin-web/
 
