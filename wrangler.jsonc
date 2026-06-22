@@ -1,5 +1,5 @@
 {
-  "name": "pause-breathe",
+  "name": "breathe",
   "main": ".open-next/worker.js",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
