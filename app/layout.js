@@ -10,7 +10,7 @@ export const SEO_CONFIG = {
   siteName: "Pause & Breathe",
   siteUrl: "https://breathe.latifyrashin.workers.dev/",
   description: "Professional mental health and psychological services. Expert consultations, therapy sessions, and wellness programs tailored to your needs.",
-  keywords: ["mental health", "psychology", "therapy", "consultation", "wellness", "counseling", "online therapy", "psychological services", "mental health Tehran", "therapy platform", "booking platform", "healthcare web app", "patient management", "wellness dashboard", "medical services website"],
+  keywords: ["mental health", "psychology", "therapy", "consultation", "wellness", "counseling", "online therapy", "psychological services", "therapy platform", "booking platform", "healthcare web app", "patient management", "wellness dashboard", "medical services website"],
   ogImage: "/images/screen.jpg",
   twitterHandle: "@pause-breathe",
   developerName: "Rashin Latify",
@@ -33,7 +33,7 @@ export const metadata = {
   publisher: 'Rashin Web Dev',
   openGraph: {
     type: 'website',
-    locale: 'fa_IR',
+    locale: 'en_US',
     url: 'https://breathe.latifyrashin.workers.dev/',
     siteName: 'Pause & Breathe',
     title: 'Pause & Breathe | Rashin Web Dev',
@@ -74,19 +74,10 @@ export const metadata = {
 export default function RootLayout({ children }) { 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
+    "@type": "WebSite",
     "name": "Pause & Breathe",
     "description": "Professional mental health and psychological services platform with online booking and therapy sessions.",
     "url": "https://breathe.latifyrashin.workers.dev/",
-    "telephone": "+49 30 12345678",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Berlin",
-      "addressRegion": "Berlin",
-      "addressCountry": "DE"
-    },
-    "openingHours": "Mo-Th 07:00-18:00",
-    "priceRange": "$$",
     "image": "/images/screen.jpg",
     "sameAs": [
       "https://rashin-web-dev.ir"
@@ -96,11 +87,8 @@ export default function RootLayout({ children }) {
       "name": "Rashin Latify",
       "url": "https://www.rashin-web-dev.ir/"
     },
-    "knowsLanguage": ["fa", "en", "de"],
-    "areaServed": {
-      "@type": "Country",
-      "name": "Germany"
-    }
+    "knowsLanguage": ["en"],
+    "inLanguage": "en"
   };
 
   const breadcrumbJsonLd = {
@@ -119,7 +107,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       data-scroll-behavior="smooth"
-      lang="fa"
+      lang="en"
       dir="ltr"
       suppressHydrationWarning
     >
@@ -134,7 +122,7 @@ export default function RootLayout({ children }) {
           name="developer"
           content="Rashin Web Dev — https://rashin-web-dev.ir"
         />
-        <meta name="generator" content="Next.js 15, React 18, Material-UI" />
+        <meta name="generator" content="Next.js 16, React 18, Material-UI" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -110,9 +110,9 @@ export default function Landing() {
                 }}
               >
                 {[
-                  { icon: "📷", label: "Instagram", href: "#" },
-                  { icon: "✈️", label: "Telegram", href: "#" },
-                  { icon: "💬", label: "WhatsApp", href: "#" },
+                  { icon: "📷", label: "Instagram (demo)", href: "/demo/social" },
+                  { icon: "✈️", label: "Telegram (demo)", href: "/demo/social" },
+                  { icon: "💬", label: "WhatsApp (demo)", href: "/demo/social" },
                 ].map((social, idx) => (
                   <motion.div
                     key={idx}
@@ -122,6 +122,7 @@ export default function Landing() {
                     <Box
                       component="a"
                       href={social.href}
+                      aria-label={social.label}
                       sx={{
                         width: 44,
                         height: 44,
@@ -209,7 +210,7 @@ export default function Landing() {
                         letterSpacing: "0.02em",
                       }}
                     >
-                      Professional Mental Health Services Tehran
+                      Professional Mental Health Services
                     </Typography>
                   </Box>
                 </Box>
@@ -382,10 +383,6 @@ export default function Landing() {
                 }}
               >
                 {[
-                  { value: "5000+", label: "Clients Served" },
-                  { value: "25+", label: "Expert Consultants" },
-                  { value: "15+", label: "Years Experience" },
-                  { value: "98%", label: "Satisfaction Rate" },
                 ].map((stat, idx) => (
                   <Box key={idx} sx={{ textAlign: "center" }}>
                      <Typography

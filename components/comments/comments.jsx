@@ -236,6 +236,21 @@ export default function Comments() {
             </Typography>
           </Slide>
 
+          <Slide direction="up" delay={0.25}>
+            <Typography
+              sx={{
+                maxWidth: "600px",
+                mx: "auto",
+                fontSize: "0.85rem",
+                color: theme.palette.text.secondary,
+                fontStyle: "italic",
+                mb: 1,
+              }}
+            >
+              Sample testimonials — fictional content for demonstration only.
+            </Typography>
+          </Slide>
+
           <Slide direction="up" delay={0.2}>
             <Typography
               sx={{
@@ -274,6 +289,11 @@ export default function Comments() {
         </Box>
 
         {/* Trust indicators */}
+        <Box sx={{ textAlign: "center", mb: 2 }}>
+          <Typography sx={{ fontSize: "0.85rem", fontStyle: "italic", color: theme.palette.text.secondary }}>
+            Sample rating: 4.9/5 — demo data, not based on real client reviews.
+          </Typography>
+        </Box>
         <Box
           sx={{
             display: "flex",
@@ -284,9 +304,9 @@ export default function Comments() {
           }}
         >
           {[
-            { value: "5000+", label: "Happy Clients" },
-            { value: "4.9", label: "Average Rating" },
-            { value: "25+", label: "Certified Experts" },
+            { value: "5000+", label: "Sample: Happy Clients (demo)" },
+            { value: "4.9", label: "Sample: Average Rating (demo)" },
+            { value: "25+", label: "Sample: Certified Experts (demo)" },
           ].map((stat, idx) => (
             <Box key={idx} sx={{ textAlign: "center" }}>
               <Typography

@@ -109,7 +109,7 @@ useEffect(() => {
                   className=" mx-auto"
                 />
                 <Typography className="!LabelLarge-R">
-                  Licensed professionals
+                  Licensed professionals (sample — fictional demonstration content)
                 </Typography>
               </Box>
               <Box className=" flex items-center gap-2">
@@ -192,7 +192,9 @@ useEffect(() => {
               className="flex  gap-5 mt-4 mr-2   child:rounded-full
                child:flex child:items-center child:align-top  "
             >
-              <Box className="w-6 h-6 !bg-[#E1F3DB] hover:!bg-[#55A630]    hover:transition-all  ">
+              <Box
+              className="w-6 h-6 !bg-[#E1F3DB] hover:!bg-[#55A630]    hover:transition-all  ">
+                <a href="/demo/social" aria-label="Instagram (demo)">
                 <InstagramIcon
                   sx={{
                     fontSize: "0.8rem",
@@ -204,8 +206,10 @@ useEffect(() => {
                   className=" mx-auto"
                   fontSize="1rem"
                 />
+                </a>
               </Box>
               <Box className="w-6 h-6 !bg-[#E1F3DB] hover:!bg-[#55A630]    hover:transition-all   ">
+                <a href="/demo/social" aria-label="Telegram (demo)">
                 <TelegramIcon
                   sx={{
                     fontSize: "0.8rem",
@@ -217,8 +221,10 @@ useEffect(() => {
                   className=" mx-auto"
                   fontSize="1rem"
                 />
+                </a>
               </Box>
               <Box className="w-6 h-6 !bg-[#E1F3DB] hover:!bg-[#55A630]    hover:transition-all  ">
+                <a href="/demo/social" aria-label="WhatsApp (demo)">
                 <WhatsAppIcon
                   sx={{
                     fontSize: "0.8rem",
@@ -230,6 +236,7 @@ useEffect(() => {
                   className=" mx-auto"
                   fontSize="1rem"
                 />
+                </a>
               </Box>
             </Box>
           </Box>

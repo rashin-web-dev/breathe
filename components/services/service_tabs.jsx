@@ -23,9 +23,9 @@ const treatments = [
     description: "Comprehensive stress treatment using evidence-based approaches including CBT, acceptance and commitment therapy (ACT), and stress inoculation training. Our consultants help you develop healthy coping mechanisms, improve work-life balance, and build emotional resilience.",
     image: "/images/psychologist.jpg",
     stats: [
-      { value: "90%", label: "Stress Reduction" },
-      { value: "8+", label: "Week Program" },
-      { value: "24/7", label: "Support Access" },
+      { value: "90%", label: "Sample: Stress Reduction (demo)" },
+      { value: "8+", label: "Sample: Week Program (demo)" },
+      { value: "Sample", label: "Support Access (demo)" },
     ],
   },
   {
@@ -164,6 +164,9 @@ function TabPanel({ children, value, index, ...other }) {
                   </Box>
                 ))}
               </Box>
+              <Typography sx={{ mt: 1, fontSize: "0.75rem", fontStyle: "italic", color: theme.palette.text.secondary }}>
+                Illustrative demo metrics — fictional values, not based on clinical research or actual treatment outcomes.
+              </Typography>
             </Box>
           </Box>
         </Box>

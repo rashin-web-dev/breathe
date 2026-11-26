@@ -119,6 +119,10 @@ export default function CTASection() {
           >
             Take the first step towards a healthier, happier you. Our team of certified
             professionals is ready to guide you through every stage of your wellness journey.
+            {" "}
+            <span style={{ fontStyle: "italic", opacity: 0.8 }}>
+              (Sample professional profile — fictional demonstration content. Credentials have not been verified.)
+            </span>
           </Typography>
         </motion.div>
 
@@ -211,10 +215,10 @@ export default function CTASection() {
             }}
           >
             {[
-              { icon: "✓", label: "Licensed Professionals" },
-              { icon: "🔒", label: "100% Confidential" },
-              { icon: "⭐", label: "5-Star Rated" },
-              { icon: "💯", label: "Satisfaction Guaranteed" },
+              { icon: "✓", label: "Sample: Licensed Professionals (demo)" },
+              { icon: "🔒", label: "Sample: Confidentiality (demo)" },
+              { icon: "⭐", label: "Sample rating (demo)" },
+              { icon: "💯", label: "Example promotional message — demo content only." },
             ].map((badge, idx) => (
               <Box
                 key={idx}

@@ -45,7 +45,7 @@ const ContactUs = () => {
                     Office Address
                   </Typography>
                   <Typography className="!LabelLarge-R">
-                    Tehran - Saadat Abad, Kash Square
+                    Contact details available on request
                   </Typography>
                 </Box>
               </Box>
@@ -73,7 +73,7 @@ const ContactUs = () => {
                     Phone Numbers
                   </Typography>
                   <Typography className="!LabelLarge-R">
-                    Tel: 021-12345678 | Mobile: 09123456789
+                    Contact details available on request
                   </Typography>
                 </Box>
               </Box>

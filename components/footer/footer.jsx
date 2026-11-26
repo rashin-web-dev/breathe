@@ -23,7 +23,6 @@ const footerLinks = {
     { label: "Stress Management", href: "#" },
     { label: "Anxiety Therapy", href: "#" },
     { label: "Family Counseling", href: "#" },
-    { label: "Emergency Support", href: "#" },
   ],
   company: [
     { label: "About Us", href: "/about-us" },
@@ -34,19 +33,14 @@ const footerLinks = {
   ],
   support: [
     { label: "FAQ", href: "#" },
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Service", href: "#" },
-    { label: "Insurance", href: "#" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Service", href: "/terms-of-service" },
+    { label: "Cookie Policy", href: "/cookie-policy" },
+    { label: "Insurance (demo)", href: "#" },
   ],
 };
 
-const contactItems = [
-    { icon: <TabletMacIcon sx={{ fontSize: "1.3rem" }} />, label: "+49 30 12345678", href: "tel:+493012345678" },
-    { icon: <PhoneInTalkIcon sx={{ fontSize: "1.1rem" }} />, label: "+49 171 23456789", href: "tel:+4917123456789" },
-    { icon: <MailOutlinedIcon sx={{ fontSize: "1.3rem" }} />, label: "info@breathe.de", href: "mailto:info@breathe.de" },
-    { icon: <RoomIcon sx={{ fontSize: "1.8rem" }} />, label: "Berlin, Mitte, Friedrichstraße 123", href: "#" },
-    { icon: <AccessTimeIcon sx={{ fontSize: "1.3rem" }} />, label: "Mon-Thu 8AM-6PM", href: "#" },
-];
+const contactItems = [];
 
 export default function Footer() {
   return (
@@ -153,7 +147,7 @@ export default function Footer() {
                   }}
                 >
                   Professional mental health and psychological services in
-                  Tehran. Your wellness journey starts here.
+                  Your wellness journey starts here.
                 </Typography>
               </Box>
             </Slide>
@@ -161,9 +155,9 @@ export default function Footer() {
             {/* Social icons */}
             <Box sx={{ display: "flex", gap: 1.5 }}>
               {[
-                { icon: <InstagramIcon />, href: "#", color: "#E4405F" },
-                { icon: <TelegramIcon />, href: "#", color: "#0088cc" },
-                { icon: <WhatsAppIcon />, href: "#", color: "#25D366" },
+                { icon: <InstagramIcon />, href: "/demo/social", color: "#E4405F", label: "Instagram (demo)" },
+                { icon: <TelegramIcon />, href: "/demo/social", color: "#0088cc", label: "Telegram (demo)" },
+                { icon: <WhatsAppIcon />, href: "/demo/social", color: "#25D366", label: "WhatsApp (demo)" },
               ].map((social, idx) => (
                 <motion.div
                   key={idx}
@@ -173,6 +167,7 @@ export default function Footer() {
                   <IconButton
                     component="a"
                     href={social.href}
+                    aria-label={social.label}
                     sx={{
                       width: 40,
                       height: 40,
@@ -418,7 +413,7 @@ export default function Footer() {
               Crafted by{" "}
               <Link
                 key="rashin-web-dev"
-                href="https://www.rashin-web-dev.ir//"
+                href="https://www.rashin-web-dev.ir/"
                 style={{ color: "#55A630", fontWeight: 500, textDecoration: "none" }}
               >
                 Rashin Web Dev
@@ -427,11 +422,11 @@ export default function Footer() {
             </Typography>
           </Box>
           <Box sx={{ display: "flex", gap: 3 }}>
-            {["Privacy Policy", "Terms of Service", "Cookie Policy"].map(
+            {["Privacy Policy (demo)", "Terms of Service (demo)", "Cookie Policy (demo)"].map(
               (item, idx) => (
                 <Link
                   key={idx}
-                  href="#"
+                  href="/legal"
                   style={{ textDecoration: "none", color: "inherit" }}
                 >
                   <Typography

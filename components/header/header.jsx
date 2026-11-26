@@ -36,28 +36,7 @@ const navLinks = [
   { name: "Contact", route: "/contact-us" },
 ];
 
-const contactInfo = [
-  {
-    icon: <span style={{ fontSize: "0.9rem" }}> &#9742;</span>,
-    label: "+49 30 12345678",
-    href: "tel:+493012345678",
-  },
-  {
-    icon: <span style={{ fontSize: "0.9rem" }}>✉</span>,
-    label: "info@breathe.de",
-    href: "mailto:info@breathe.de",
-  },
-  {
-    icon: <span style={{ fontSize: "1rem" }}>📍</span>,
-    label: "Berlin, Mitte, Friedrichstraße 123",
-    href: "#",
-  },
-  {
-    icon: <span style={{ fontSize: "0.9rem" }}>🕐</span>,
-    label: "Mon-Thu 8AM-6PM",
-    href: "#",
-  },
-];
+const contactInfo = [];
 
 export default function Header() {
   const router = useRouter();
@@ -159,18 +138,6 @@ export default function Header() {
                 ))}
               </Box>
               <Box sx={{ display: "flex", gap: 1, alignItems: "center" }}>
-                <Chip
-                  size="small"
-                  label="24/7 Support Available"
-                  sx={{
-                    bgcolor: "rgba(85,166,48,0.2)",
-                    color: "#86efac",
-                    fontSize: "0.7rem",
-                    height: 22,
-                    "& .MuiChip-label": { px: 1 },
-                    display: { xs: "none", sm: "flex" },
-                  }}
-                />
                 <IconButton
                   size="small"
                   onClick={() => setInfoOpen(true)}
