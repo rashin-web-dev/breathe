@@ -15,8 +15,8 @@ export const SEO_CONFIG = {
   twitterHandle: "@pause-breathe",
   developerName: "Rashin Latify",
   developerBrand: "Rashin Web Dev",
-  developerUrl: "https://www.rashin-web-dev.ir/",
-  developerGitLab: "https://gitlab.com/rashin-web/",
+  developerUrl: "https://github.com/rashin-web-dev/breathe/",
+  developerGitLab: "https://github.com/rashin-web-dev/breathe",
 };
 
 // Default metadata for the site
@@ -28,7 +28,7 @@ export const metadata = {
   }, 
   description: 'Professional mental health services booking platform built by Rashin Web Dev. Full-stack product development for healthcare, MVPs, booking systems, and modern web applications.', 
   keywords: ['mental health', 'psychology', 'therapy', 'consultation', 'wellness', 'counseling', 'online therapy', 'psychological services', 'healthcare web app', 'booking platform', 'Rashin Web Dev', 'Rashin Latify', 'full-stack developer', 'MVP development', 'product development', 'Next.js', 'React', 'Material-UI'],
-  authors: [{ name: 'Rashin Latify', url: 'https://www.rashin-web-dev.ir/' }],
+  authors: [{ name: 'Rashin Latify', url: 'https://github.com/rashin-web-dev/breathe/' }],
   creator: 'Rashin Latify',
   publisher: 'Rashin Web Dev',
   openGraph: {
@@ -80,12 +80,12 @@ export default function RootLayout({ children }) {
     "url": "https://breathe.latifyrashin.workers.dev/",
     "image": "/images/screen.jpg",
     "sameAs": [
-      "https://rashin-web-dev.ir"
+      "https://github.com/rashin-web-dev/breathe"
     ],
     "founder": {
       "@type": "Person",
       "name": "Rashin Latify",
-      "url": "https://www.rashin-web-dev.ir/"
+      "url": "https://github.com/rashin-web-dev/breathe/"
     },
     "knowsLanguage": ["en"],
     "inLanguage": "en"
@@ -120,7 +120,7 @@ export default function RootLayout({ children }) {
         <meta name="author" content="Rashin Latify" />
         <meta
           name="developer"
-          content="Rashin Web Dev — https://rashin-web-dev.ir"
+          content="Rashin Web Dev — https://github.com/rashin-web-dev/breathe"
         />
         <meta name="generator" content="Next.js 16, React 18, Material-UI" />
         <script

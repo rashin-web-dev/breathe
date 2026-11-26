@@ -413,7 +413,7 @@ export default function Footer() {
               Crafted by{" "}
               <Link
                 key="rashin-web-dev"
-                href="https://www.rashin-web-dev.ir/"
+                href="https://github.com/rashin-web-dev/breathe/"
                 style={{ color: "#55A630", fontWeight: 500, textDecoration: "none" }}
               >
                 Rashin Web Dev

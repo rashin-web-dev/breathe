@@ -4,7 +4,7 @@ Built by **Rashin Web Dev**
 
 Full-Stack Product & MVP Development
 
-Website: https://www.rashin-web-dev.ir/
+Website: https://github.com/rashin-web-dev/breathe/
 
 ## Live Demo
 
@@ -12,7 +12,7 @@ Website: https://www.rashin-web-dev.ir/
 
 ## Repository
 
-**GitLab:** http://gitlab.com/rashin-web/
+**GitHub:** https://github.com/rashin-web-dev/breathe
 
 ## Badges
 
@@ -338,7 +338,7 @@ This project demonstrates production-grade frontend engineering with measurable 
 
 ```bash
 # Clone the repository
-git clone https://gitlab.com/rashin-web/breathe.git
+git clone https://github.com/rashin-web-dev/breathe.git
 cd breathe
 
 # Install dependencies
@@ -485,9 +485,9 @@ Full-Stack Product & MVP Developer.
 
 I specialize in building MVPs, booking platforms, educational systems, dashboards, and modern web applications using modern engineering practices and AI-assisted development workflows.
 
-Website: https://www.rashin-web-dev.ir/
+Website: https://github.com/rashin-web-dev/breathe/
 
-GitLab: http://gitlab.com/rashin-web/
+GitHub: https://github.com/rashin-web-dev/breathe
 
 ---
 
